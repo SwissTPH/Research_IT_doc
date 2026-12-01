@@ -45,3 +45,25 @@ This document explains how to use **Swiss TPH-provided skills** in ChatGPT and C
 1. Open Claude and go to **Customize** sidebar, then search for the skill you need.
 2. Add the Swiss TPH-provided skills using **three-dot (···)**.
 3. Use skills by typing **/** followed by the skill name in your chat.
+
+
+
+## Codex or Claude Code (CLI users)
+
+1. **Download the skill.** Open the skill's page in Claude or ChatGPT, click the **⋯** (three dots in upper right) menu and choose **Download**. You get either a `.zip` file (ChatGPT) or a `.skill` file (Claude).
+
+2. **Unzip it.**
+
+   - **`.zip` (ChatGPT):** extract with right-click.
+   - **`.skill` (Claude):** a `.skill` file is a zip file with a different ending. Rename it from `swisstph-design.skill` to `swisstph-design.zip` and unzip it the same way.
+
+3. **Move the unzipped folder into your personal skills folder** (`~` is your home folder):
+
+   | Tool        | Put the skill folder here                                    |
+   | ----------- | ------------------------------------------------------------ |
+   | Codex       | `~/.codex/skills/`→ e.g. `~/.codex/skills/swisstph-design/`  |
+   | Claude Code | `~/.claude/skills/` → e.g. `~/.claude/skills/swisstph-design/` |
+
+   On Windows, the home directory is `C:\Users\<you>\`. If the `skills` folder doesn't exist yet, create it.
+
+4. **Use the skill**: use with `/` in Claude Code or `@` in Codex.
