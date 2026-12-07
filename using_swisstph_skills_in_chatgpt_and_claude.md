@@ -4,6 +4,8 @@ This document explains how to use **Swiss TPH-provided skills** in ChatGPT and C
 
 **Please follow the instructions below for the application you are using.**
 
+Want to know more about skills? Please refer to [AI literacy training 3](https://swisstph.sharepoint.com/sites/KnowledgeHub/Freigegebene%20Dokumente/Forms/AllItems.aspx?FolderCTID=0x012000CB3B95C5A99C60469B125693FF77E02D&id=%2Fsites%2FKnowledgeHub%2FFreigegebene%20Dokumente%2FAI%20at%20SwissTPH%2FAI%20Literacy%20Workshops%202026%2FWorkshop%203%20Using%20skills%20and%20agents%20to%20boost%20your%20AI%20use).
+
 
 
 ## 🌐 ChatGPT Web
