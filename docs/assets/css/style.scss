@@ -1,0 +1,46 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Swiss TPH colours on top of the default Minimal theme.
+// Only colours change: fonts, sizes, spacing and layout stay as they are.
+// Palette: Swiss TPH design style guide.
+
+$stph-indigo:    #432ca1;  // links, site title (replaces theme blue #267CB9)
+$stph-indigo-20: #d9d4ec;  // dividers
+$stph-black:     #000000;  // headings, bold text
+$stph-grey-60:   #666666;  // body text (theme default #727272)
+
+body {
+  color: $stph-grey-60;
+}
+
+h1, h2, h3, h4, h5, h6,
+strong {
+  color: $stph-black;
+}
+
+a {
+  color: $stph-indigo;
+}
+
+a:hover,
+a:focus {
+  color: $stph-black;
+}
+
+a small,
+a:hover small {
+  color: $stph-grey-60;
+}
+
+hr {
+  background: $stph-indigo-20;
+}
+
+@media print, screen and (max-width: 960px) {
+  section {
+    border-color: $stph-indigo-20;
+  }
+}
