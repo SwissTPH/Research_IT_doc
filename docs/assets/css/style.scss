@@ -39,6 +39,12 @@ hr {
   background: $stph-indigo-20;
 }
 
+// Hide the theme's 'Hosted on GitHub Pages — Theme by orderedlist' line
+// (theme is CC0, no attribution required). Keeps 'maintained by SwissTPH'.
+footer p:last-child {
+  display: none;
+}
+
 @media print, screen and (max-width: 960px) {
   section {
     border-color: $stph-indigo-20;
