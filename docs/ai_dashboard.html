@@ -295,17 +295,22 @@
               <span class="col-hint" data-i18n="col_gdpval_hint">real-world work tasks, Elo (higher is better)</span>
               <span class="sort-icon">⇅</span>
             </th>
-            <th class="sortable" onclick="sortTable(this,7,'num')" scope="col" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+            <th class="sortable th-wrap" onclick="sortTable(this,7,'num')" scope="col" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+              <span data-i18n="col_mlcr">MLCR-AA</span>
+              <span class="col-hint" data-i18n="col_mlcr_hint">medical record reasoning, pass rate 0–100%</span>
+              <span class="sort-icon">⇅</span>
+            </th>
+            <th class="sortable" onclick="sortTable(this,8,'num')" scope="col" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
               <span data-i18n="col_price">API price</span>
               <span class="col-hint" data-i18n="col_price_hint">CHF / 1M tokens</span>
               <span class="sort-icon">⇅</span>
             </th>
-            <th class="sortable" onclick="sortTable(this,8,'num')" scope="col" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+            <th class="sortable" onclick="sortTable(this,9,'num')" scope="col" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
               <span data-i18n="col_speed">Speed</span>
               <span class="col-hint" data-i18n="col_speed_hint">tokens / second</span>
               <span class="sort-icon">⇅</span>
             </th>
-            <th class="sortable" onclick="sortTable(this,9,'num')" scope="col" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+            <th class="sortable" onclick="sortTable(this,10,'num')" scope="col" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
               <span data-i18n="col_ctx">Context window</span>
               <span class="col-hint" data-i18n="col_ctx_hint">k tokens (1k ≈ 750 words)</span>
               <span class="sort-icon">⇅</span>
@@ -317,287 +322,324 @@
   <td class="rank" data-label="#">1</td>
   <td class="model-name" data-label="Model" data-val="Claude Fable 5.2 (max)">Claude Fable 5.2 (max)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="Anthropic"><span class="vendor-tag">Anthropic</span></td>
-  <td data-label="AA Intelligence Index" data-val="64.77">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:64.77%"></div></div><span class="score-num">65</span></div>
+  <td data-label="AA Intelligence Index" data-val="64.7656">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:64.8%"></div></div><span class="score-num">65</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="80.200">80%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="79.133">79%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="80.2000">80%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="79.1333">79%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1829.88">1,830<span class="unit"> Elo</span></td>
+  <td class="bench" data-label="MLCR-AA" data-val="43.8889">44%</td>
   <td class="price" data-label="Price" data-val="4.8929"><span class="unit">CHF </span>4.89<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="110.35">110<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="110.01">110<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr class="top2">
   <td class="rank" data-label="#">2</td>
   <td class="model-name" data-label="Model" data-val="Claude Fable 5.2 (xhigh)">Claude Fable 5.2 (xhigh)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="Anthropic"><span class="vendor-tag">Anthropic</span></td>
-  <td data-label="AA Intelligence Index" data-val="62.22">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:62.22%"></div></div><span class="score-num">62</span></div>
+  <td data-label="AA Intelligence Index" data-val="62.2167">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:62.2%"></div></div><span class="score-num">62</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="75.800">76%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="78.033">78%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="75.8000">76%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="78.0333">78%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1754.44">1,754<span class="unit"> Elo</span></td>
+  <td class="na" data-label="MLCR-AA" data-val="">not reported</td>
   <td class="price" data-label="Price" data-val="4.8929"><span class="unit">CHF </span>4.89<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="109.69">110<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="109.60">110<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr class="top3">
   <td class="rank" data-label="#">3</td>
   <td class="model-name" data-label="Model" data-val="GPT-6.2 Astra (max)">GPT-6.2 Astra (max)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="OpenAI"><span class="vendor-tag">OpenAI</span></td>
-  <td data-label="AA Intelligence Index" data-val="62.19">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:62.19%"></div></div><span class="score-num">62</span></div>
+  <td data-label="AA Intelligence Index" data-val="62.1893">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:62.2%"></div></div><span class="score-num">62</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="72.200">72%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="68.567">69%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="72.2000">72%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="68.5667">69%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1563.06">1,563<span class="unit"> Elo</span></td>
+  <td class="bench" data-label="MLCR-AA" data-val="39.4444">39%</td>
   <td class="price" data-label="Price" data-val="5.0122"><span class="unit">CHF </span>5.01<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="39.33">39<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="39.47">39<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">4</td>
   <td class="model-name" data-label="Model" data-val="Claude Fable 5.2 (high)">Claude Fable 5.2 (high)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="Anthropic"><span class="vendor-tag">Anthropic</span></td>
-  <td data-label="AA Intelligence Index" data-val="61.87">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:61.87%"></div></div><span class="score-num">62</span></div>
+  <td data-label="AA Intelligence Index" data-val="61.8724">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:61.9%"></div></div><span class="score-num">62</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="73.800">74%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="77.233">77%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="73.8000">74%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="77.2333">77%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1719.15">1,719<span class="unit"> Elo</span></td>
+  <td class="na" data-label="MLCR-AA" data-val="">not reported</td>
   <td class="price" data-label="Price" data-val="4.8929"><span class="unit">CHF </span>4.89<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="107.01">107<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="107.10">107<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">5</td>
   <td class="model-name" data-label="Model" data-val="GPT-6.2 Astra (xhigh)">GPT-6.2 Astra (xhigh)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="OpenAI"><span class="vendor-tag">OpenAI</span></td>
-  <td data-label="AA Intelligence Index" data-val="61.76">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:61.76%"></div></div><span class="score-num">62</span></div>
+  <td data-label="AA Intelligence Index" data-val="61.7623">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:61.8%"></div></div><span class="score-num">62</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="67.300">67%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="67.200">67%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="67.3000">67%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="67.2000">67%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="37.7778">38%</td>
   <td class="price" data-label="Price" data-val="5.0122"><span class="unit">CHF </span>5.01<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="38.49">38<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="37.88">38<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">6</td>
   <td class="model-name" data-label="Model" data-val="Gemini 4 Neon (xhigh)">Gemini 4 Neon (xhigh)<span class="badge-mm">Vision</span><span class="badge-mm">Audio</span><span class="badge-mm">Video</span></td>
   <td data-label="Company" data-val="Google"><span class="vendor-tag">Google</span></td>
-  <td data-label="AA Intelligence Index" data-val="61.55">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:61.55%"></div></div><span class="score-num">62</span></div>
+  <td data-label="AA Intelligence Index" data-val="61.5498">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:61.5%"></div></div><span class="score-num">62</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="71.300">71%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="60.467">60%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="71.3000">71%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="60.4667">60%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="31.6667">32%</td>
   <td class="price" data-label="Price" data-val="1.8796"><span class="unit">CHF </span>1.88<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="89.45">89<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="87.73">88<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">7</td>
   <td class="model-name" data-label="Model" data-val="GPT-6.2 Astra (high)">GPT-6.2 Astra (high)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="OpenAI"><span class="vendor-tag">OpenAI</span></td>
-  <td data-label="AA Intelligence Index" data-val="60.29">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:60.29%"></div></div><span class="score-num">60</span></div>
+  <td data-label="AA Intelligence Index" data-val="60.2902">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:60.3%"></div></div><span class="score-num">60</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="65.900">66%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="66.333">66%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="65.9000">66%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="66.3333">66%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="35.5556">36%</td>
   <td class="price" data-label="Price" data-val="5.0122"><span class="unit">CHF </span>5.01<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="37.94">38<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="37.91">38<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">8</td>
   <td class="model-name" data-label="Model" data-val="Gemini 4 Carbon (high)">Gemini 4 Carbon (high)<span class="badge-mm">Vision</span><span class="badge-mm">Audio</span><span class="badge-mm">Video</span></td>
   <td data-label="Company" data-val="Google"><span class="vendor-tag">Google</span></td>
-  <td data-label="AA Intelligence Index" data-val="60.13">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:60.13%"></div></div><span class="score-num">60</span></div>
+  <td data-label="AA Intelligence Index" data-val="60.1267">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:60.1%"></div></div><span class="score-num">60</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="69.100">69%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="58.267">58%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="69.1000">69%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="58.2667">58%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1732.68">1,733<span class="unit"> Elo</span></td>
+  <td class="bench" data-label="MLCR-AA" data-val="19.4444">19%</td>
   <td class="price" data-label="Price" data-val="2.5061"><span class="unit">CHF </span>2.51<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="59.78">60<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="60.24">60<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">9</td>
   <td class="model-name" data-label="Model" data-val="Gemini 4 Neon (high)">Gemini 4 Neon (high)<span class="badge-mm">Vision</span><span class="badge-mm">Audio</span><span class="badge-mm">Video</span></td>
   <td data-label="Company" data-val="Google"><span class="vendor-tag">Google</span></td>
-  <td data-label="AA Intelligence Index" data-val="59.82">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:59.82%"></div></div><span class="score-num">60</span></div>
+  <td data-label="AA Intelligence Index" data-val="59.8210">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:59.8%"></div></div><span class="score-num">60</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="68.400">68%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="59.400">59%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="68.4000">68%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="59.4000">59%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="28.8889">29%</td>
   <td class="price" data-label="Price" data-val="1.8796"><span class="unit">CHF </span>1.88<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="96.65">97<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="97.36">97<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">10</td>
   <td class="model-name" data-label="Model" data-val="Claude Opus 5.5 (max)">Claude Opus 5.5 (max)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="Anthropic"><span class="vendor-tag">Anthropic</span></td>
-  <td data-label="AA Intelligence Index" data-val="59.12">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:59.12%"></div></div><span class="score-num">59</span></div>
+  <td data-label="AA Intelligence Index" data-val="59.1250">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:59.1%"></div></div><span class="score-num">59</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="67.900">68%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="65.500">66%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="67.9000">68%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="65.5000">66%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1866.27">1,866<span class="unit"> Elo</span></td>
+  <td class="bench" data-label="MLCR-AA" data-val="27.7778">28%</td>
   <td class="price" data-label="Price" data-val="2.5061"><span class="unit">CHF </span>2.51<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="117.02">117<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="117.08">117<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">11</td>
   <td class="model-name" data-label="Model" data-val="Gemini 4 Carbon (medium)">Gemini 4 Carbon (medium)<span class="badge-mm">Vision</span><span class="badge-mm">Audio</span><span class="badge-mm">Video</span></td>
   <td data-label="Company" data-val="Google"><span class="vendor-tag">Google</span></td>
-  <td data-label="AA Intelligence Index" data-val="58.36">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:58.36%"></div></div><span class="score-num">58</span></div>
+  <td data-label="AA Intelligence Index" data-val="58.3598">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:58.4%"></div></div><span class="score-num">58</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="67.400">67%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="48.933">49%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="67.4000">67%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="48.9333">49%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="18.3333">18%</td>
   <td class="price" data-label="Price" data-val="2.5061"><span class="unit">CHF </span>2.51<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="59.81">60<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="60.85">61<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">12</td>
   <td class="model-name" data-label="Model" data-val="Claude Opus 5.5 (xhigh)">Claude Opus 5.5 (xhigh)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="Anthropic"><span class="vendor-tag">Anthropic</span></td>
-  <td data-label="AA Intelligence Index" data-val="57.52">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:57.52%"></div></div><span class="score-num">58</span></div>
+  <td data-label="AA Intelligence Index" data-val="57.5154">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:57.5%"></div></div><span class="score-num">58</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="64.000">64%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="65.533">66%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="64.0000">64%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="65.5333">66%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1838.59">1,839<span class="unit"> Elo</span></td>
+  <td class="bench" data-label="MLCR-AA" data-val="25.0000">25%</td>
   <td class="price" data-label="Price" data-val="2.5061"><span class="unit">CHF </span>2.51<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="110.16">110<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="110.29">110<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">13</td>
   <td class="model-name" data-label="Model" data-val="GPT-6.2 Sol (max)">GPT-6.2 Sol (max)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="OpenAI"><span class="vendor-tag">OpenAI</span></td>
-  <td data-label="AA Intelligence Index" data-val="57.26">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:57.26%"></div></div><span class="score-num">57</span></div>
+  <td data-label="AA Intelligence Index" data-val="57.2576">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:57.3%"></div></div><span class="score-num">57</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="64.000">64%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="61.633">62%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="64.0000">64%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="61.6333">62%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1551.12">1,551<span class="unit"> Elo</span></td>
+  <td class="bench" data-label="MLCR-AA" data-val="37.2222">37%</td>
   <td class="price" data-label="Price" data-val="1.2531"><span class="unit">CHF </span>1.25<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="62.68">63<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="62.66">63<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">14</td>
   <td class="model-name" data-label="Model" data-val="GPT-6.2 Astra (medium)">GPT-6.2 Astra (medium)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="OpenAI"><span class="vendor-tag">OpenAI</span></td>
-  <td data-label="AA Intelligence Index" data-val="57.05">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:57.05%"></div></div><span class="score-num">57</span></div>
+  <td data-label="AA Intelligence Index" data-val="57.0491">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:57.0%"></div></div><span class="score-num">57</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="56.000">56%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="64.167">64%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="56.0000">56%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="64.1667">64%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="32.7778">33%</td>
   <td class="price" data-label="Price" data-val="5.0122"><span class="unit">CHF </span>5.01<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="38.47">38<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="38.64">39<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">15</td>
   <td class="model-name" data-label="Model" data-val="Claude Fable 5.2 (medium)">Claude Fable 5.2 (medium)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="Anthropic"><span class="vendor-tag">Anthropic</span></td>
-  <td data-label="AA Intelligence Index" data-val="56.32">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:56.32%"></div></div><span class="score-num">56</span></div>
+  <td data-label="AA Intelligence Index" data-val="56.3220">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:56.3%"></div></div><span class="score-num">56</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="66.300">66%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="76.967">77%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="66.3000">66%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="76.9667">77%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1595.32">1,595<span class="unit"> Elo</span></td>
+  <td class="na" data-label="MLCR-AA" data-val="">not reported</td>
   <td class="price" data-label="Price" data-val="4.8929"><span class="unit">CHF </span>4.89<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="107.42">107<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="107.44">107<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">16</td>
   <td class="model-name" data-label="Model" data-val="GPT-6.2 Sol (xhigh)">GPT-6.2 Sol (xhigh)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="OpenAI"><span class="vendor-tag">OpenAI</span></td>
-  <td data-label="AA Intelligence Index" data-val="55.63">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:55.63%"></div></div><span class="score-num">56</span></div>
+  <td data-label="AA Intelligence Index" data-val="55.6341">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:55.6%"></div></div><span class="score-num">56</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="61.800">62%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="60.700">61%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="61.8000">62%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="60.7000">61%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="35.0000">35%</td>
   <td class="price" data-label="Price" data-val="1.2531"><span class="unit">CHF </span>1.25<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="64.56">65<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="63.62">64<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">17</td>
   <td class="model-name" data-label="Model" data-val="Gemini 4 Neon (medium)">Gemini 4 Neon (medium)<span class="badge-mm">Vision</span><span class="badge-mm">Audio</span><span class="badge-mm">Video</span></td>
   <td data-label="Company" data-val="Google"><span class="vendor-tag">Google</span></td>
-  <td data-label="AA Intelligence Index" data-val="54.91">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.91%"></div></div><span class="score-num">55</span></div>
+  <td data-label="AA Intelligence Index" data-val="54.9128">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.9%"></div></div><span class="score-num">55</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="63.600">64%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="57.933">58%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="63.6000">64%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="57.9333">58%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="30.5556">31%</td>
   <td class="price" data-label="Price" data-val="1.8796"><span class="unit">CHF </span>1.88<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="99.47">99<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="99.41">99<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">18</td>
   <td class="model-name" data-label="Model" data-val="GPT-6.2 Sol (high)">GPT-6.2 Sol (high)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="OpenAI"><span class="vendor-tag">OpenAI</span></td>
-  <td data-label="AA Intelligence Index" data-val="54.84">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.84%"></div></div><span class="score-num">55</span></div>
+  <td data-label="AA Intelligence Index" data-val="54.8394">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.8%"></div></div><span class="score-num">55</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="58.300">58%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="61.433">61%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="58.3000">58%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="61.4333">61%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="33.8889">34%</td>
   <td class="price" data-label="Price" data-val="1.2531"><span class="unit">CHF </span>1.25<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="62.98">63<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="61.78">62<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">19</td>
   <td class="model-name" data-label="Model" data-val="Claude Sonnet 5.5 (max)">Claude Sonnet 5.5 (max)<span class="badge-mm">Vision</span></td>
   <td data-label="Company" data-val="Anthropic"><span class="vendor-tag">Anthropic</span></td>
-  <td data-label="AA Intelligence Index" data-val="54.73">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.73%"></div></div><span class="score-num">55</span></div>
+  <td data-label="AA Intelligence Index" data-val="54.7282">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.7%"></div></div><span class="score-num">55</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="53.300">53%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="51.467">51%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="53.3000">53%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="51.4667">51%</td>
   <td class="bench" data-label="GDPval-AA v2.1" data-val="1837.82">1,838<span class="unit"> Elo</span></td>
+  <td class="bench" data-label="MLCR-AA" data-val="41.6667">42%</td>
   <td class="price" data-label="Price" data-val="1.2531"><span class="unit">CHF </span>1.25<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="144.34">144<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="144.29">144<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
 <tr>
   <td class="rank" data-label="#">20</td>
   <td class="model-name" data-label="Model" data-val="Gemini 4 Carbon (low)">Gemini 4 Carbon (low)<span class="badge-mm">Vision</span><span class="badge-mm">Audio</span><span class="badge-mm">Video</span></td>
   <td data-label="Company" data-val="Google"><span class="vendor-tag">Google</span></td>
-  <td data-label="AA Intelligence Index" data-val="54.17">
-    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.17%"></div></div><span class="score-num">54</span></div>
+  <td data-label="AA Intelligence Index" data-val="54.1701">
+    <div class="score-wrap"><div class="score-bar-bg"><div class="score-bar-fill" style="width:54.2%"></div></div><span class="score-num">54</span></div>
   </td>
-  <td class="bench" data-label="HLE-Diamond" data-val="61.900">62%</td>
-  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="49.233">49%</td>
+  <td class="bench" data-label="HLE-Diamond" data-val="61.9000">62%</td>
+  <td class="bench" data-label="AA-Omniscience v1.1 accuracy" data-val="49.2333">49%</td>
   <td class="na" data-label="GDPval-AA v2.1" data-val="">not reported</td>
+  <td class="bench" data-label="MLCR-AA" data-val="18.8889">19%</td>
   <td class="price" data-label="Price" data-val="2.5061"><span class="unit">CHF </span>2.51<span class="unit">/M</span></td>
-  <td class="speed" data-label="Speed" data-val="58.81">59<span class="unit"> t/s</span></td>
+  <td class="speed" data-label="Speed" data-val="59.71">60<span class="unit"> t/s</span></td>
   <td class="ctx"   data-label="Context" data-val="1000">1,000<span class="unit">k</span></td>
 </tr>
         </tbody>
       </table>
     </div>
     <div class="legend" data-i18n="legend">
-      <strong>How to read:</strong> The <strong>Artificial Analysis Intelligence Index</strong> (0–100) is a single blended quality score. The next three columns show specific skills – AA-Omniscience v1.1 and HLE-Diamond are part of the current Intelligence Index (v5.0.2), while Artificial Analysis now lists GDPval-AA as a ‘legacy’ benchmark (no longer in the Index): <strong>HLE-Diamond</strong> = 1,000 cleaned and revised expert-level academic questions from Humanity's Last Exam, half reasoning and half knowledge, 272 with an image (0–100%); <strong>AA-Omniscience v1.1 accuracy</strong> = share of 3,000 factual questions across 6 major subject areas answered correctly (0–100%) – it counts correct answers only and says nothing about whether a model admits ignorance or invents an answer; <strong>GDPval-AA v2.1</strong> = 220 real-world professional tasks across 44 occupations and 9 industries, scored as an Elo rating from blind pairwise comparisons (higher is better). Artificial Analysis publishes this as raw Elo, anchored to DeepSeek V4.1 Flash (max) at 1,600 – a relative ranking, <em>not</em> the share of tasks completed correctly. GDPval-AA v2.1 scores are published for 10 of these 20 models. <a href="https://artificialanalysis.ai/evaluations/scicode" target="_blank">SciCode</a> (scientific coding) was left out on 8 December 2026: only 7 of the 20 models have a score, it is now a legacy benchmark, and Artificial Analysis marks it as ‘under review’ after an independent audit flagged possible errors in its dataset. <span class="badge-os" style="vertical-align:baseline">Open</span> = weights publicly downloadable. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = input modalities beyond text. Open-weights status comes from the Artificial Analysis dataset; modalities were checked per model on Artificial Analysis or the provider's API docs. A missing badge means 'not confirmed', not 'not supported'. Audio and video input are confirmed only for Gemini 4 Neon and Gemini 4 Carbon. <strong>Price</strong> = CHF per 1M tokens at USD 1 = CHF 0.8524 (8 December 2026). The leaderboard page now shows cost per task rather than a per-token price, so we calculated the blended rate ourselves from the Artificial Analysis list prices using its published 7:2:1 ratio of cache-hit : input : output tokens. It is a per-token rate, so it is identical for every reasoning-effort setting of a model – what changes is how many tokens the model spends. Speed ≈ words/sec. Context = max text at once. Suffixes such as (max), (high), (medium) are reasoning-effort settings of the same model, scored separately. 'not reported' means the value is not published; those cells always sort to the bottom. Data: <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank">Artificial Analysis</a> (<a href="https://artificialanalysis.ai/evaluations/hle-diamond" target="_blank">HLE-Diamond</a>, <a href="https://artificialanalysis.ai/evaluations/omniscience" target="_blank">AA-Omniscience</a>, <a href="https://artificialanalysis.ai/evaluations/gdpval-aa" target="_blank">GDPval-AA</a>) – verify before decisions.
+      <strong>How to read:</strong> The <strong>Artificial Analysis Intelligence Index</strong> (0–100) is a single blended quality score.
+      The next four columns show specific skills – AA-Omniscience v1.1 and HLE-Diamond are part of the current Intelligence Index (v5.0.2), Artificial Analysis now lists GDPval-AA as a ‘legacy’ benchmark (no longer in the Index), and MLCR-AA is a standalone evaluation that does not count towards the Index: <strong>HLE-Diamond</strong> = 1,000 cleaned and revised expert-level academic questions from Humanity's Last Exam, half reasoning and half knowledge, 272 with an image (0–100%);
+      <strong>AA-Omniscience v1.1 accuracy</strong> = share of 3,000 factual questions across 6 major subject areas answered correctly (0–100%) – it counts correct answers only and says nothing about whether a model admits ignorance or invents an answer;
+      <strong>GDPval-AA v2.1</strong> = 220 real-world professional tasks across 44 occupations and 9 industries, scored as an Elo rating from blind pairwise comparisons (higher is better). Artificial Analysis publishes this as raw Elo, anchored to DeepSeek V4.1 Flash (max) at 1,600 – a relative ranking, <em>not</em> the share of tasks completed correctly.
+      <strong>MLCR-AA</strong> = reasoning over long, fragmented medical records (synthetic case files of about 25,000–64,000 tokens, roughly 19,000–48,000 words) – for example rebuilding a treatment timeline or judging whether an injury is linked to a workplace incident; from an open benchmark by Wisedocs. The score is the pass rate (0–100%): the share of answers that a majority of three AI judges, checking against expert-annotated reference answers, find complete and free of any claim that contradicts the record. Artificial Analysis runs a private set of 60 of the hardest questions 3 times each, so small differences should not be over-read, and the tasks mirror insurance and healthcare claims review rather than direct patient care. SciCode (writing scientific analysis code) is left out on 8 December 2026: only 7 of the top 20 models have a score, and Artificial Analysis lists it as legacy and marks it ‘under review’ after an independent audit flagged possible errors in its dataset. GDPval-AA v2.1 has a score for 10 of the 20 models and MLCR-AA for 17.
+      <span class="badge-os" style="vertical-align:baseline">Open</span> = weights publicly downloadable.
+      <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = input modalities beyond text.
+      Open-weights status comes from the Artificial Analysis dataset; modalities were checked per model on Artificial Analysis or the provider's API docs.
+      A missing badge means 'not confirmed', not 'not supported'.
+      Audio and video input are confirmed only for Gemini 4 Neon and Gemini 4 Carbon.
+      <strong>Price</strong> = CHF per 1M tokens at USD 1 = CHF 0.8524 (8 December 2026).
+      The leaderboard page now shows cost per task rather than a per-token price, so we calculated the blended rate ourselves from the Artificial Analysis list prices using its published 7:2:1 ratio of cache-hit : input : output tokens.
+      It is a per-token rate, so it is identical for every reasoning-effort setting of a model – what changes is how many tokens the model spends.
+      Speed ≈ words/sec.
+      Context = max text at once.
+      Suffixes such as (max), (high), (medium) are reasoning-effort settings of the same model, scored separately.
+      'not reported' means the value is not published; those cells always sort to the bottom.
+      Data: <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank">Artificial Analysis</a> (<a href="https://artificialanalysis.ai/evaluations/scicode" target="_blank">SciCode</a>, <a href="https://artificialanalysis.ai/evaluations/hle-diamond" target="_blank">HLE-Diamond</a>, <a href="https://artificialanalysis.ai/evaluations/omniscience" target="_blank">AA-Omniscience</a>, <a href="https://artificialanalysis.ai/evaluations/gdpval-aa" target="_blank">GDPval-AA</a>, <a href="https://artificialanalysis.ai/evaluations/mlcr-aa" target="_blank">MLCR-AA</a>) – verify before decisions.
     </div>
   </section>
 
@@ -612,327 +654,239 @@
     <div class="news-grid">
       <div class="news-card cat-releases">
         <div class="news-card-header" data-i18n="cat_releases">New AI models released</div>
-        <div class="news-card-body">
-<div class="news-item">
-  <span class="news-company">Cohere — Transcribe 2 (open-weight speech recognition)</span>
+        <div class="news-card-body"><div class="news-item">
+  <span class="news-company">Cohere — Transcribe 2</span>
   <br>
-  <span class="lc lang-en">New open-weight speech-to-text model, plus a small 450M-parameter ‘Nano’ version for laptops and edge devices. Cohere says it is the most accurate open-weight model on the Open ASR Leaderboard; it adds word-level timestamps and automatic language detection. Released under Apache 2.0, so interview recordings can be transcribed on your own hardware without sending audio to a third party.</span>
-  <span class="lc lang-de">Neues Open-Weight-Modell für Spracherkennung, dazu eine kleine «Nano»-Version mit 450 Mio. Parametern für Laptops und Edge-Geräte. Laut Cohere das genaueste Open-Weight-Modell im Open ASR Leaderboard; neu sind Zeitstempel pro Wort und automatische Spracherkennung. Unter Apache 2.0 veröffentlicht – Interviewaufnahmen lassen sich so auf eigener Hardware transkribieren, ohne Audio an Dritte zu senden.</span>
-  <span class="lc lang-fr">Nouveau modèle de transcription vocale à poids ouverts, avec une petite version « Nano » de 450 M de paramètres pour ordinateurs portables et appareils en périphérie. Selon Cohere, c'est le modèle à poids ouverts le plus précis du classement Open ASR ; il ajoute l'horodatage par mot et la détection automatique de la langue. Publié sous licence Apache 2.0 : les enregistrements d'entretiens peuvent être transcrits sur votre propre matériel, sans envoyer l'audio à un tiers.</span>
-  <span class="lc lang-it">Nuovo modello open-weight di trascrizione vocale, con una piccola versione «Nano» da 450 milioni di parametri per portatili e dispositivi edge. Secondo Cohere è il modello open-weight più accurato dell'Open ASR Leaderboard; aggiunge marcatori temporali per parola e rilevamento automatico della lingua. Rilasciato con licenza Apache 2.0: le registrazioni delle interviste si possono trascrivere sul proprio hardware, senza inviare l'audio a terzi.</span>
-  <span class="lc lang-zh">全新开放权重语音转文字模型，另有适用于笔记本和边缘设备的 4.5 亿参数「Nano」小版本。Cohere 称其为 Open ASR 排行榜上最准确的开放权重模型，并新增逐词时间戳和自动语言识别。采用 Apache 2.0 许可发布，访谈录音可在自有硬件上转写，无需将音频发送给第三方。</span>
+  <span class="lc lang-en">Cohere released Transcribe 2 and a smaller Transcribe 2 Nano, freely downloadable speech-to-text models (Apache 2.0 licence) that turn recordings into text with word-level timestamps and detect the language automatically. For researchers: interview and fieldwork recordings can be transcribed on the institute's own computers, so sensitive audio does not have to leave the organisation.</span>
+  <span class="lc lang-de">Cohere hat Transcribe 2 und die kleinere Variante Transcribe 2 Nano veröffentlicht, frei herunterladbare Sprache-zu-Text-Modelle (Apache-2.0-Lizenz), die Aufnahmen mit Zeitstempeln pro Wort verschriftlichen und die Sprache automatisch erkennen. Für Forschende: Interview- und Feldaufnahmen lassen sich auf institutseigenen Rechnern transkribieren, sodass sensible Audiodaten die Organisation nicht verlassen müssen.</span>
+  <span class="lc lang-fr">Cohere a publié Transcribe 2 et sa version plus légère Transcribe 2 Nano, des modèles de transcription vocale téléchargeables librement (licence Apache 2.0) qui convertissent les enregistrements en texte avec un horodatage par mot et détectent automatiquement la langue. Pour les chercheurs : entretiens et enregistrements de terrain peuvent être transcrits sur les ordinateurs de l'institut, sans que l'audio sensible ne quitte l'organisation.</span>
+  <span class="lc lang-it">Cohere ha rilasciato Transcribe 2 e la versione più leggera Transcribe 2 Nano, modelli di trascrizione vocale scaricabili liberamente (licenza Apache 2.0) che trasformano le registrazioni in testo con marcatura temporale per parola e riconoscono la lingua automaticamente. Per i ricercatori: interviste e registrazioni sul campo possono essere trascritte sui computer dell'istituto, senza che l'audio sensibile esca dall'organizzazione.</span>
+  <span class="lc lang-zh">Cohere 发布 Transcribe 2 及更小的 Transcribe 2 Nano，均为可免费下载的语音转文字模型（Apache 2.0 许可），可将录音转为带逐词时间戳的文字，并自动识别语言。对研究人员而言：访谈和田野录音可在机构自己的电脑上转写，敏感音频无需离开机构。</span>
   <br><a class="news-source" href="https://cohere.com/blog/transcribe-2" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">Alibaba (Qwen) — Qwen4-35B-A3B</span>
-  <span class="tag-old">2026-12-04</span>
+  <span class="news-company">Google — MedGemma 2</span>
+  <span class="tag-old">2026-12-03</span>
   <br>
-  <span class="lc lang-en">First open-weight model in the Qwen4 family. It reads text, images and video and handles up to about 1 million tokens at once. Only about 3 billion of its 35 billion parameters are used for each token, which keeps it fast and cheap to run. Apache 2.0 licence – a candidate for analysing documents and images on your own servers.</span>
-  <span class="lc lang-de">Erstes Open-Weight-Modell der Qwen4-Familie. Es verarbeitet Text, Bilder und Video und bis zu rund 1 Million Tokens auf einmal. Pro Token sind nur etwa 3 von 35 Milliarden Parametern aktiv, was es schnell und günstig im Betrieb macht. Apache-2.0-Lizenz – ein Kandidat für die Analyse von Dokumenten und Bildern auf eigenen Servern.</span>
-  <span class="lc lang-fr">Premier modèle à poids ouverts de la famille Qwen4. Il lit le texte, les images et la vidéo et traite jusqu'à environ 1 million de tokens à la fois. Seuls quelque 3 des 35 milliards de paramètres servent pour chaque token, ce qui le rend rapide et peu coûteux à exécuter. Licence Apache 2.0 – une option pour analyser documents et images sur vos propres serveurs.</span>
-  <span class="lc lang-it">Primo modello open-weight della famiglia Qwen4. Legge testo, immagini e video e gestisce fino a circa 1 milione di token alla volta. Per ogni token sono attivi solo circa 3 dei 35 miliardi di parametri, il che lo rende veloce ed economico da eseguire. Licenza Apache 2.0 – un candidato per analizzare documenti e immagini sui propri server.</span>
-  <span class="lc lang-zh">Qwen4 系列首个开放权重模型。可读取文本、图像和视频，一次可处理约 100 万个 token。350 亿参数中每个 token 仅激活约 30 亿，因此运行快、成本低。采用 Apache 2.0 许可，可考虑用于在自有服务器上分析文档和图像。</span>
+  <span class="lc lang-en">Google released MedGemma 2, built on Gemma 4 and described as its most advanced open model for health AI developers, in two sizes. It is designed for tools that assist clinicians under their oversight – for example flagging missing information, querying authorised electronic health records and answering medical questions grounded in clinical guidelines. For health researchers: a downloadable starting point (after accepting Google's usage terms) for building and validating health tools locally – not a ready-made clinical product.</span>
+  <span class="lc lang-de">Google hat MedGemma 2 veröffentlicht, auf Basis von Gemma 4 und nach eigenen Angaben sein fortschrittlichstes offenes Modell für Entwicklerinnen und Entwickler von Gesundheits-KI, in zwei Grössen. Es ist für Werkzeuge gedacht, die Klinikerinnen und Kliniker unter deren Aufsicht unterstützen – etwa fehlende Informationen markieren, autorisierte elektronische Patientenakten abfragen und medizinische Fragen auf Basis klinischer Leitlinien beantworten. Für Gesundheitsforschende: ein herunterladbarer Ausgangspunkt (nach Annahme der Nutzungsbedingungen von Google), um Gesundheitswerkzeuge lokal zu entwickeln und zu validieren – kein fertiges klinisches Produkt.</span>
+  <span class="lc lang-fr">Google a publié MedGemma 2, fondé sur Gemma 4 et présenté comme son modèle ouvert le plus avancé pour les développeurs d'IA en santé, en deux tailles. Il est conçu pour des outils qui assistent les cliniciens sous leur supervision – par exemple signaler des informations manquantes, interroger des dossiers de santé électroniques autorisés et répondre à des questions médicales en s'appuyant sur les recommandations cliniques. Pour les chercheurs en santé : un point de départ téléchargeable (après acceptation des conditions d'utilisation de Google) pour développer et valider des outils de santé en local – pas un produit clinique prêt à l'emploi.</span>
+  <span class="lc lang-it">Google ha rilasciato MedGemma 2, basato su Gemma 4 e presentato come il suo modello aperto più avanzato per chi sviluppa IA sanitaria, in due dimensioni. È pensato per strumenti che assistono i clinici sotto la loro supervisione – ad esempio segnalare informazioni mancanti, interrogare cartelle cliniche elettroniche autorizzate e rispondere a domande mediche basandosi sulle linee guida cliniche. Per chi fa ricerca in sanità: un punto di partenza scaricabile (dopo aver accettato i termini d'uso di Google) per sviluppare e validare strumenti sanitari in locale – non un prodotto clinico pronto all'uso.</span>
+  <span class="lc lang-zh">Google 发布基于 Gemma 4 的 MedGemma 2，称其为面向医疗 AI 开发者的最先进开放模型，提供两种规模。它用于在临床人员监督下辅助其工作的工具——例如标出缺失信息、查询经授权的电子病历，以及依据临床指南回答医学问题。对健康研究人员而言：接受 Google 使用条款后即可下载，可作为在本地开发和验证医疗工具的起点——并非现成的临床产品。</span>
+  <br><a class="news-source" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank"><span data-i18n="source_link">Source →</span></a>
+</div>
+<div class="news-item">
+  <span class="news-company">Alibaba (Qwen) — Qwen4-35B-A3B</span>
+  <span class="tag-old">2026-12-03</span>
+  <br>
+  <span class="lc lang-en">Alibaba's Qwen team published Qwen4-35B-A3B, a freely downloadable model (Apache 2.0 licence) that reads text, images and video and handles about 1 million tokens (roughly 750,000 words) at once, aimed at coding and multi-step tasks. For users: a capable model that institutions can run on their own servers, keeping sensitive data in-house.</span>
+  <span class="lc lang-de">Das Qwen-Team von Alibaba hat Qwen4-35B-A3B veröffentlicht, ein frei herunterladbares Modell (Apache-2.0-Lizenz), das Text, Bilder und Video verarbeitet und rund 1 Million Tokens (etwa 750.000 Wörter) auf einmal liest – ausgelegt auf Programmieren und mehrstufige Aufgaben. Für Nutzende: ein leistungsfähiges Modell, das Institutionen auf eigenen Servern betreiben können, sodass sensible Daten im Haus bleiben.</span>
+  <span class="lc lang-fr">L'équipe Qwen d'Alibaba a publié Qwen4-35B-A3B, un modèle téléchargeable librement (licence Apache 2.0) qui lit texte, images et vidéo et traite environ 1 million de tokens (environ 750 000 mots) à la fois, conçu pour la programmation et les tâches en plusieurs étapes. Pour les utilisateurs : un modèle performant que les institutions peuvent exécuter sur leurs propres serveurs, en gardant les données sensibles en interne.</span>
+  <span class="lc lang-it">Il team Qwen di Alibaba ha pubblicato Qwen4-35B-A3B, un modello scaricabile liberamente (licenza Apache 2.0) che legge testo, immagini e video e gestisce circa 1 milione di token (circa 750.000 parole) alla volta, pensato per programmazione e compiti in più passaggi. Per gli utenti: un modello capace che le istituzioni possono eseguire sui propri server, tenendo i dati sensibili in casa.</span>
+  <span class="lc lang-zh">阿里巴巴通义千问（Qwen）团队发布 Qwen4-35B-A3B，可免费下载（Apache 2.0 许可），能处理文本、图像和视频，一次可读取约 100 万 token（约 75 万个英文单词），主要面向编程和多步骤任务。对用户而言：机构可在自有服务器上运行的强大模型，敏感数据无需外传。</span>
   <br><a class="news-source" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">Black Forest Labs — FLUX 3.1 Image</span>
-  <span class="tag-old">2026-12-03</span>
-  <br>
-  <span class="lc lang-en">The German lab's new image model generates and edits pictures in about 3 seconds, with precise edits that leave the rest of an image untouched. Handy for quick figure drafts and illustrations; check the licence terms before using outputs in publications.</span>
-  <span class="lc lang-de">Das neue Bildmodell des deutschen Labors erzeugt und bearbeitet Bilder in rund 3 Sekunden, mit präzisen Änderungen, die den Rest des Bildes unberührt lassen. Praktisch für schnelle Abbildungsentwürfe und Illustrationen; vor der Verwendung in Publikationen die Lizenzbedingungen prüfen.</span>
-  <span class="lc lang-fr">Le nouveau modèle d'image du laboratoire allemand génère et retouche des images en 3 secondes environ, avec des modifications précises qui laissent le reste de l'image intact. Pratique pour des ébauches de figures et des illustrations ; vérifiez la licence avant d'utiliser les résultats dans des publications.</span>
-  <span class="lc lang-it">Il nuovo modello di immagini del laboratorio tedesco genera e modifica immagini in circa 3 secondi, con interventi precisi che lasciano intatto il resto dell'immagine. Utile per bozze di figure e illustrazioni; verificare la licenza prima di usare i risultati nelle pubblicazioni.</span>
-  <span class="lc lang-zh">这家德国实验室的新图像模型可在约 3 秒内生成和编辑图片，精确修改局部而不影响图像其余部分。适合快速绘制图表草稿和插图；在出版物中使用前请先核实许可条款。</span>
-  <br><a class="news-source" href="https://bfl.ai/blog/flux-3-1" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">Google — Gemini 4 Live and Live Translate</span>
+  <span class="news-company">Google — Gemini 4 Live</span>
   <span class="tag-old">2026-12-02</span>
   <br>
-  <span class="lc lang-en">New real-time voice models in the Gemini API. With deep reasoning switched off, Gemini 4 Live starts replying more than three times faster than Gemini 3.8 Live; Live Translate does speech-to-speech translation across more than 70 languages and starts in under two seconds. Useful for multilingual field interviews and meetings – but the audio is processed by Google.</span>
-  <span class="lc lang-de">Neue Echtzeit-Sprachmodelle in der Gemini API. Ohne vertieftes Nachdenken beginnt Gemini 4 Live mehr als dreimal so schnell zu antworten wie Gemini 3.8 Live; Live Translate übersetzt gesprochene Sprache direkt in über 70 Sprachen und startet in unter zwei Sekunden. Nützlich für mehrsprachige Feldinterviews und Sitzungen – das Audio wird jedoch von Google verarbeitet.</span>
-  <span class="lc lang-fr">Nouveaux modèles vocaux en temps réel dans l'API Gemini. Sans raisonnement approfondi, Gemini 4 Live commence à répondre plus de trois fois plus vite que Gemini 3.8 Live ; Live Translate traduit la parole directement dans plus de 70 langues et démarre en moins de deux secondes. Utile pour les entretiens de terrain et réunions multilingues – mais l'audio est traité par Google.</span>
-  <span class="lc lang-it">Nuovi modelli vocali in tempo reale nell'API Gemini. Senza ragionamento approfondito, Gemini 4 Live inizia a rispondere oltre tre volte più velocemente di Gemini 3.8 Live; Live Translate traduce il parlato direttamente in oltre 70 lingue e parte in meno di due secondi. Utile per interviste sul campo e riunioni multilingue – ma l'audio viene elaborato da Google.</span>
-  <span class="lc lang-zh">Gemini API 推出新的实时语音模型。关闭深度推理时，Gemini 4 Live 开始回应的速度是 Gemini 3.8 Live 的三倍以上；Live Translate 支持 70 多种语言的语音到语音翻译，两秒内即可启动。适用于多语言现场访谈和会议——但音频由 Google 处理。</span>
+  <span class="lc lang-en">Google released Gemini 4 Live for real-time spoken conversation through its Live programming interface. By default it starts speaking more than three times faster than Gemini 3.8 Live, and it can switch to deeper reasoning for harder, multi-step questions. For users: a stronger base for voice assistants and spoken survey or interview tools.</span>
+  <span class="lc lang-de">Google hat Gemini 4 Live für Echtzeit-Gespräche per Sprache über seine Live-Programmierschnittstelle veröffentlicht. Standardmässig beginnt es mehr als dreimal schneller zu sprechen als Gemini 3.8 Live und kann für schwierigere, mehrstufige Fragen auf gründlicheres Schlussfolgern umschalten. Für Nutzende: eine stärkere Grundlage für Sprachassistenten und gesprochene Umfrage- oder Interviewwerkzeuge.</span>
+  <span class="lc lang-fr">Google a publié Gemini 4 Live pour la conversation orale en temps réel via son interface de programmation Live. Par défaut, il commence à parler plus de trois fois plus vite que Gemini 3.8 Live et peut passer à un raisonnement plus approfondi pour les questions complexes en plusieurs étapes. Pour les utilisateurs : une meilleure base pour les assistants vocaux et les outils d'enquête ou d'entretien oraux.</span>
+  <span class="lc lang-it">Google ha rilasciato Gemini 4 Live per conversazioni vocali in tempo reale tramite la sua interfaccia di programmazione Live. Di base inizia a parlare più di tre volte più velocemente di Gemini 3.8 Live e può passare a un ragionamento più approfondito per domande complesse in più passaggi. Per gli utenti: una base migliore per assistenti vocali e strumenti di sondaggio o intervista parlati.</span>
+  <span class="lc lang-zh">Google 发布 Gemini 4 Live，通过其 Live 编程接口进行实时语音对话。默认情况下，它开始说话的速度比 Gemini 3.8 Live 快三倍以上，遇到更难的多步骤问题时还可切换到更深入的推理。对用户而言：为语音助手和语音调查或访谈工具提供了更强的基础。</span>
   <br><a class="news-source" href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
-</div>
+<div class="news-item">
+  <span class="news-company">MiniMax — MiniMax M4</span>
+  <span class="tag-old">2026-12-03</span>
+  <br>
+  <span class="lc lang-en">Chinese lab MiniMax launched M4, its new flagship model, available now through its platform and programming interface. MiniMax describes it as 'open-weight', but the model files were not yet on its Hugging Face page on 8 December. For users: another option to watch – check where data is processed before using it with sensitive material.</span>
+  <span class="lc lang-de">Das chinesische Labor MiniMax hat M4 lanciert, sein neues Spitzenmodell, ab sofort über seine Plattform und Programmierschnittstelle verfügbar. MiniMax bezeichnet es als «open-weight», doch am 8. Dezember lagen die Modelldateien noch nicht auf seiner Hugging-Face-Seite. Für Nutzende: eine weitere Option – vor der Nutzung mit sensiblen Daten prüfen, wo die Daten verarbeitet werden.</span>
+  <span class="lc lang-fr">Le laboratoire chinois MiniMax a lancé M4, son nouveau modèle phare, disponible dès maintenant via sa plateforme et son interface de programmation. MiniMax le décrit comme « open-weight », mais les fichiers du modèle n'étaient pas encore sur sa page Hugging Face le 8 décembre. Pour les utilisateurs : une option de plus – vérifiez où les données sont traitées avant tout usage avec des données sensibles.</span>
+  <span class="lc lang-it">Il laboratorio cinese MiniMax ha lanciato M4, il suo nuovo modello di punta, già disponibile tramite piattaforma e interfaccia di programmazione. MiniMax lo descrive come «open-weight», ma l'8 dicembre i file del modello non erano ancora sulla sua pagina Hugging Face. Per gli utenti: un'opzione in più – verificare dove vengono trattati i dati prima di usarlo con dati sensibili.</span>
+  <span class="lc lang-zh">中国实验室 MiniMax 发布新旗舰模型 M4，现已可通过其平台和编程接口使用。MiniMax 称其为「开放权重」模型，但截至 12 月 8 日其 Hugging Face 页面尚未提供模型文件。对用户而言：又一个可选方案——用于敏感数据前，请先确认数据在何处处理。</span>
+  <br><a class="news-source" href="https://platform.minimax.io/docs/release-notes" target="_blank"><span data-i18n="source_link">Source →</span></a>
+</div></div>
       </div>
       <div class="news-card cat-pricing">
         <div class="news-card-header" data-i18n="cat_pricing">Price and plan changes</div>
-        <div class="news-card-body">
-<div class="news-item">
-  <span class="news-company">Google — Gemini 4 Carbon and Argon leave launch pricing</span>
+        <div class="news-card-body"><div class="news-item">
+  <span class="news-company">Google — older Gemini models retired and rerouted</span>
   <span class="tag-old">2026-12-01</span>
   <br>
-  <span class="lc lang-en">The introductory price period ended on 30 November. Both models now cost USD 4 per million input tokens and USD 20 per million output tokens (thinking tokens count as output). Budget for higher API bills if you started projects at the launch price.</span>
-  <span class="lc lang-de">Die Einführungspreise endeten am 30. November. Beide Modelle kosten nun USD 4 pro Million Eingabe-Tokens und USD 20 pro Million Ausgabe-Tokens (Denk-Tokens zählen als Ausgabe). Wer Projekte zum Startpreis begonnen hat, sollte höhere API-Kosten einplanen.</span>
-  <span class="lc lang-fr">La période de prix de lancement a pris fin le 30 novembre. Les deux modèles coûtent désormais 4 USD par million de tokens en entrée et 20 USD par million en sortie (les tokens de réflexion comptent comme sortie). Prévoyez des factures API plus élevées si vos projets ont démarré au prix de lancement.</span>
-  <span class="lc lang-it">Il periodo di prezzi introduttivi è terminato il 30 novembre. Entrambi i modelli costano ora 4 USD per milione di token in input e 20 USD per milione in output (i token di ragionamento contano come output). Prevedere costi API più alti se i progetti sono partiti al prezzo di lancio.</span>
-  <span class="lc lang-zh">推广价格已于 11 月 30 日结束。两款模型现为每百万输入 token 4 美元、每百万输出 token 20 美元（思考 token 按输出计费）。如项目按首发价格启动，请预留更高的 API 费用。</span>
+  <span class="lc lang-en">Since 1 December, requests to the retired Gemini 2.5 Pro and Gemini 2.5 Flash are automatically sent to newer models (Gemini 3.8 Flash and Gemini 3.5 Flash-Lite) and billed at their rates; from 15 December, Gemini 4 Argon requests go to Gemini 4 Carbon, which may use more 'thinking' tokens per answer. For users: scripts and tools that name these models should be updated to avoid changed results and unexpected costs.</span>
+  <span class="lc lang-de">Seit 1. Dezember werden Anfragen an die ausgemusterten Modelle Gemini 2.5 Pro und Gemini 2.5 Flash automatisch an neuere Modelle (Gemini 3.8 Flash bzw. Gemini 3.5 Flash-Lite) weitergeleitet und zu deren Preisen abgerechnet; ab 15. Dezember gehen Anfragen an Gemini 4 Argon an Gemini 4 Carbon, das pro Antwort mehr «Denk»-Tokens verbrauchen kann. Für Nutzende: Skripte und Werkzeuge, die diese Modelle aufrufen, sollten angepasst werden, um veränderte Ergebnisse und unerwartete Kosten zu vermeiden.</span>
+  <span class="lc lang-fr">Depuis le 1er décembre, les requêtes vers Gemini 2.5 Pro et Gemini 2.5 Flash, retirés, sont automatiquement redirigées vers des modèles plus récents (Gemini 3.8 Flash et Gemini 3.5 Flash-Lite) et facturées à leurs tarifs ; à partir du 15 décembre, les requêtes vers Gemini 4 Argon iront vers Gemini 4 Carbon, qui peut consommer davantage de tokens de « réflexion » par réponse. Pour les utilisateurs : les scripts et outils qui appellent ces modèles doivent être mis à jour pour éviter des résultats modifiés et des coûts imprévus.</span>
+  <span class="lc lang-it">Dal 1° dicembre le richieste ai modelli ritirati Gemini 2.5 Pro e Gemini 2.5 Flash vengono inoltrate automaticamente a modelli più recenti (Gemini 3.8 Flash e Gemini 3.5 Flash-Lite) e fatturate alle loro tariffe; dal 15 dicembre le richieste a Gemini 4 Argon andranno a Gemini 4 Carbon, che può usare più token di «ragionamento» per risposta. Per gli utenti: script e strumenti che richiamano questi modelli vanno aggiornati per evitare risultati diversi e costi imprevisti.</span>
+  <span class="lc lang-zh">自 12 月 1 日起，对已停用的 Gemini 2.5 Pro 和 Gemini 2.5 Flash 的请求会自动转发至更新的模型（分别为 Gemini 3.8 Flash 和 Gemini 3.5 Flash-Lite），并按新模型价格计费；自 12 月 15 日起，Gemini 4 Argon 的请求将转至 Gemini 4 Carbon，后者每次回答可能消耗更多「思考」token。对用户而言：调用这些模型的脚本和工具应及时更新，以免结果变化或产生意外费用。</span>
   <br><a class="news-source" href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">Google — Gemini 4 Argon folded into Carbon</span>
-  <span class="tag-old">2026-12-01</span>
-  <br>
-  <span class="lc lang-en">Gemini 4 Argon is deprecated. From 15 December, all requests to it are sent to Gemini 4 Carbon at the same rates. Carbon can ‘think’ longer on hard tasks, so the same request may use more output tokens and cost more – review token limits before then.</span>
-  <span class="lc lang-de">Gemini 4 Argon wird eingestellt. Ab 15. Dezember werden alle Anfragen zu gleichen Preisen an Gemini 4 Carbon weitergeleitet. Carbon kann bei schweren Aufgaben länger «nachdenken», dieselbe Anfrage kann also mehr Ausgabe-Tokens verbrauchen und mehr kosten – Token-Limits vorher prüfen.</span>
-  <span class="lc lang-fr">Gemini 4 Argon est déprécié. À partir du 15 décembre, toutes les requêtes sont redirigées vers Gemini 4 Carbon aux mêmes tarifs. Carbon peut « réfléchir » plus longtemps sur les tâches difficiles : une même requête peut donc consommer plus de tokens en sortie et coûter plus cher – vérifiez vos limites de tokens d'ici là.</span>
-  <span class="lc lang-it">Gemini 4 Argon è deprecato. Dal 15 dicembre tutte le richieste vengono inoltrate a Gemini 4 Carbon alle stesse tariffe. Carbon può «ragionare» più a lungo sui compiti difficili, quindi la stessa richiesta può usare più token in output e costare di più – controllare i limiti di token prima di allora.</span>
-  <span class="lc lang-zh">Gemini 4 Argon 已弃用。自 12 月 15 日起，所有请求将按相同费率转至 Gemini 4 Carbon。Carbon 在复杂任务上可能「思考」更久，同一请求可能消耗更多输出 token、费用更高——请在此之前检查 token 上限设置。</span>
-  <br><a class="news-source" href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">Google — Gemini 2.5 Pro and 2.5 Flash requests rerouted</span>
-  <span class="tag-old">2026-12-01</span>
-  <br>
-  <span class="lc lang-en">Since 1 December, requests to Gemini 2.5 Pro go to Gemini 3.8 Flash, and requests to Gemini 2.5 Flash go to Gemini 3.5 Flash-Lite, billed at the new models' rates. Old scripts keep running but may give different answers – re-check any analysis pipeline that relied on these models for reproducible results.</span>
-  <span class="lc lang-de">Seit 1. Dezember gehen Anfragen an Gemini 2.5 Pro an Gemini 3.8 Flash und Anfragen an Gemini 2.5 Flash an Gemini 3.5 Flash-Lite, abgerechnet zu den Preisen der neuen Modelle. Alte Skripte laufen weiter, liefern aber möglicherweise andere Antworten – Auswertungen, die auf reproduzierbare Ergebnisse dieser Modelle angewiesen sind, erneut prüfen.</span>
-  <span class="lc lang-fr">Depuis le 1er décembre, les requêtes vers Gemini 2.5 Pro sont envoyées à Gemini 3.8 Flash et celles vers Gemini 2.5 Flash à Gemini 3.5 Flash-Lite, facturées aux tarifs des nouveaux modèles. Les anciens scripts fonctionnent toujours mais peuvent donner d'autres réponses – revérifiez toute chaîne d'analyse qui comptait sur ces modèles pour des résultats reproductibles.</span>
-  <span class="lc lang-it">Dal 1° dicembre le richieste a Gemini 2.5 Pro vanno a Gemini 3.8 Flash e quelle a Gemini 2.5 Flash a Gemini 3.5 Flash-Lite, fatturate alle tariffe dei nuovi modelli. I vecchi script continuano a funzionare ma possono dare risposte diverse – ricontrollare le pipeline di analisi che contavano su questi modelli per risultati riproducibili.</span>
-  <span class="lc lang-zh">自 12 月 1 日起，发往 Gemini 2.5 Pro 的请求转至 Gemini 3.8 Flash，发往 Gemini 2.5 Flash 的请求转至 Gemini 3.5 Flash-Lite，并按新模型费率计费。旧脚本仍可运行，但回答可能不同——依赖这些模型获得可复现结果的分析流程需重新核查。</span>
-  <br><a class="news-source" href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-</div>
+</div></div>
       </div>
       <div class="news-card cat-policy">
         <div class="news-card-header" data-i18n="cat_policy">Privacy, rules and terms</div>
-        <div class="news-card-body">
-<div class="news-item">
+        <div class="news-card-body"><div class="news-item">
   <span class="news-company">Anthropic and OpenAI — joint statement on cryptography</span>
+  <span class="tag-old">2026-12-05</span>
   <br>
-  <span class="lc lang-en">While testing unreleased models, both labs separately found weaknesses in some of the cryptography that protects the internet. They say NIST's post-quantum standards are not affected and there is no immediate threat to the public, and they back the US government's call to move to post-quantum encryption quickly (a nine-company statement on 2 December said the same). For IT teams: plan the post-quantum upgrade sooner.</span>
-  <span class="lc lang-de">Beim Testen unveröffentlichter Modelle fanden beide Labore unabhängig voneinander Schwachstellen in Teilen der Kryptografie, die das Internet schützt. Die Post-Quanten-Standards von NIST seien nicht betroffen und es bestehe keine unmittelbare Gefahr für die Öffentlichkeit; beide unterstützen den Aufruf der US-Regierung, rasch auf Post-Quanten-Verschlüsselung umzusteigen (eine Erklärung von neun Unternehmen vom 2. Dezember sagt dasselbe). Für IT-Teams: den Post-Quanten-Umstieg früher einplanen.</span>
-  <span class="lc lang-fr">En testant des modèles non publiés, les deux laboratoires ont chacun découvert des faiblesses dans une partie de la cryptographie qui protège Internet. Selon eux, les normes post-quantiques du NIST ne sont pas touchées et il n'y a pas de menace immédiate pour le public ; ils soutiennent l'appel du gouvernement américain à passer rapidement au chiffrement post-quantique (une déclaration de neuf entreprises le 2 décembre va dans le même sens). Pour les équipes informatiques : avancer la migration post-quantique.</span>
-  <span class="lc lang-it">Testando modelli non ancora rilasciati, i due laboratori hanno trovato separatamente debolezze in parte della crittografia che protegge Internet. Gli standard post-quantistici del NIST non sono coinvolti e non c'è una minaccia immediata per il pubblico; entrambi sostengono l'invito del governo USA a passare rapidamente alla crittografia post-quantistica (una dichiarazione di nove aziende del 2 dicembre dice lo stesso). Per i team IT: anticipare la migrazione post-quantistica.</span>
-  <span class="lc lang-zh">两家实验室在测试未发布模型时，各自发现了保护互联网的部分密码学存在弱点。它们表示 NIST 后量子标准不受影响，对公众也没有直接威胁，并支持美国政府尽快迁移到后量子加密的呼吁（12 月 2 日九家公司的联合声明也持相同立场）。对 IT 团队而言：应提前规划后量子升级。</span>
+  <span class="lc lang-en">Anthropic and OpenAI said that, while testing unreleased models, their researchers separately found weaknesses in some of the cryptography that protects the internet. They say this is not an immediate threat to the public and does not affect the new 'post-quantum' encryption standards; they reported it to the US government and back its call to speed up the move to post-quantum cryptography. For institutions: a prompt for IT teams to plan encryption upgrades – no action needed by individual users.</span>
+  <span class="lc lang-de">Anthropic und OpenAI teilen mit, dass ihre Forschenden beim Testen noch unveröffentlichter Modelle unabhängig voneinander Schwachstellen in Teilen der Kryptografie gefunden haben, die das Internet schützt. Laut den Firmen ist dies keine unmittelbare Gefahr für die Öffentlichkeit und betrifft die neuen «Post-Quanten»-Verschlüsselungsstandards nicht; sie haben die US-Regierung informiert und unterstützen deren Aufruf, den Umstieg auf Post-Quanten-Kryptografie zu beschleunigen. Für Institutionen: ein Anlass für IT-Teams, Verschlüsselungs-Upgrades zu planen – Einzelpersonen müssen nichts tun.</span>
+  <span class="lc lang-fr">Anthropic et OpenAI indiquent que leurs chercheurs, en testant des modèles non encore publiés, ont découvert séparément des faiblesses dans une partie de la cryptographie qui protège Internet. Selon eux, ce n'est pas une menace immédiate pour le public et cela ne concerne pas les nouvelles normes de chiffrement « post-quantique » ; ils l'ont signalé au gouvernement américain et soutiennent son appel à accélérer le passage à la cryptographie post-quantique. Pour les institutions : une incitation pour les équipes informatiques à planifier la mise à niveau du chiffrement – aucune action requise pour les utilisateurs individuels.</span>
+  <span class="lc lang-it">Anthropic e OpenAI riferiscono che i loro ricercatori, testando modelli non ancora pubblicati, hanno trovato separatamente debolezze in parte della crittografia che protegge Internet. Secondo le aziende non si tratta di una minaccia immediata per il pubblico e non riguarda i nuovi standard di cifratura «post-quantistica»; l'hanno segnalato al governo statunitense e sostengono il suo invito ad accelerare il passaggio alla crittografia post-quantistica. Per le istituzioni: uno stimolo per i team informatici a pianificare l'aggiornamento della cifratura – nessuna azione richiesta ai singoli utenti.</span>
+  <span class="lc lang-zh">Anthropic 和 OpenAI 表示，其研究人员在测试尚未发布的模型时，分别发现了保护互联网的部分密码体系存在弱点。两家公司称这并非对公众的直接威胁，也不影响新的「后量子」加密标准；它们已向美国政府报告，并支持政府加快迁移到后量子密码的呼吁。对机构而言：提醒 IT 团队规划加密升级——个人用户无需采取行动。</span>
   <br><a class="news-source" href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">EU — AI Act deadline for marking AI-generated content</span>
-  <span class="tag-old">2026-12-02</span>
-  <br>
-  <span class="lc lang-en">Under the amended EU AI Act, 2 December was the deadline for AI systems already on the market to mark the content they generate (for example with watermarks), and for systems to comply with the new ban on ‘nudifier’ apps and AI-generated child sexual abuse material. Expect more labels and provenance data on AI images, audio and text from tools used in EU projects.</span>
-  <span class="lc lang-de">Nach dem geänderten EU AI Act lief am 2. Dezember die Frist ab, bis zu der bereits auf dem Markt befindliche KI-Systeme ihre erzeugten Inhalte kennzeichnen müssen (etwa mit Wasserzeichen) und Systeme das neue Verbot von «Nudifier»-Apps und KI-generiertem Material sexuellen Kindesmissbrauchs einhalten müssen. In EU-Projekten genutzte Werkzeuge dürften KI-Bilder, -Audio und -Texte künftig häufiger kennzeichnen und mit Herkunftsangaben versehen.</span>
-  <span class="lc lang-fr">Selon l'AI Act européen modifié, le 2 décembre était l'échéance pour que les systèmes d'IA déjà sur le marché marquent le contenu qu'ils génèrent (par exemple par filigrane) et pour que les systèmes respectent la nouvelle interdiction des applications de « déshabillage » et du matériel pédopornographique généré par IA. Attendez-vous à davantage d'étiquettes et de données de provenance sur les images, sons et textes produits par les outils utilisés dans les projets européens.</span>
-  <span class="lc lang-it">Secondo l'AI Act UE modificato, il 2 dicembre era la scadenza entro cui i sistemi di IA già sul mercato devono marcare i contenuti che generano (ad esempio con filigrane) e i sistemi devono adeguarsi al nuovo divieto delle app di «nudificazione» e del materiale pedopornografico generato dall'IA. Aspettarsi più etichette e dati di provenienza su immagini, audio e testi prodotti dagli strumenti usati nei progetti UE.</span>
-  <span class="lc lang-zh">根据修订后的欧盟《人工智能法案》，12 月 2 日是已上市 AI 系统对其生成内容进行标记（如加水印）的截止日期，也是相关系统遵守「脱衣」类应用及 AI 生成儿童性虐待材料新禁令的截止日期。欧盟项目中使用的工具今后会更多地为 AI 生成的图像、音频和文本添加标签和来源信息。</span>
-  <br><a class="news-source" href="https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">Mistral AI — marking and detecting AI-generated content</span>
-  <span class="tag-old">2026-12-02</span>
-  <br>
-  <span class="lc lang-en">Mistral now marks AI-generated output with invisible watermarks and C2PA metadata (a common standard for recording where content came from) – on by default in its Vibe app, opt-in for API users. A detection API and a public verification page let anyone check whether a text or file came from Mistral, in line with the EU AI Act.</span>
-  <span class="lc lang-de">Mistral kennzeichnet KI-generierte Ausgaben nun mit unsichtbaren Wasserzeichen und C2PA-Metadaten (ein gängiger Standard für Herkunftsangaben) – in der Vibe-App standardmässig aktiv, für API-Nutzer optional. Eine Erkennungs-API und eine öffentliche Prüfseite zeigen, ob ein Text oder eine Datei von Mistral stammt, im Einklang mit dem EU AI Act.</span>
-  <span class="lc lang-fr">Mistral marque désormais ses contenus générés avec des filigranes invisibles et des métadonnées C2PA (une norme courante pour indiquer l'origine d'un contenu) – activé par défaut dans l'application Vibe, en option pour les utilisateurs de l'API. Une API de détection et une page publique de vérification permettent de savoir si un texte ou un fichier provient de Mistral, conformément à l'AI Act européen.</span>
-  <span class="lc lang-it">Mistral ora marca i contenuti generati con filigrane invisibili e metadati C2PA (uno standard comune per indicare l'origine dei contenuti) – attivo di default nell'app Vibe, opzionale per gli utenti API. Un'API di rilevamento e una pagina pubblica di verifica permettono di controllare se un testo o un file proviene da Mistral, in linea con l'AI Act UE.</span>
-  <span class="lc lang-zh">Mistral 现为其 AI 生成内容添加不可见水印和 C2PA 元数据（一种记录内容来源的通用标准）——Vibe 应用默认开启，API 用户可自行选择开启。检测 API 和公开验证页面可用于核实文本或文件是否出自 Mistral，以符合欧盟《人工智能法案》。</span>
-  <br><a class="news-source" href="https://mistral.ai/news/content-authenticity/" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">Google — Gemini keeps cached prompts on disk for up to 12 hours</span>
+  <span class="news-company">Google — Gemini 4 request caches kept on disk for up to 12 hours</span>
   <span class="tag-old">2026-12-04</span>
   <br>
-  <span class="lc lang-en">Gemini 4 models can now keep cached parts of your prompts in encrypted disk storage for up to 12 hours (previously in memory only), at no extra fee – repeat requests get cheaper, but your data is held longer. Projects with an approved zero-data-retention exception are excluded; check your settings if you send sensitive data.</span>
-  <span class="lc lang-de">Gemini-4-Modelle können zwischengespeicherte Teile Ihrer Prompts nun bis zu 12 Stunden verschlüsselt auf Datenträgern ablegen (bisher nur im Arbeitsspeicher), ohne Aufpreis – wiederholte Anfragen werden günstiger, Ihre Daten aber länger gehalten. Projekte mit genehmigter Zero-Data-Retention-Ausnahme sind ausgenommen; bei sensiblen Daten die Einstellungen prüfen.</span>
-  <span class="lc lang-fr">Les modèles Gemini 4 peuvent désormais conserver les parties de vos prompts mises en cache sur disque chiffré pendant 12 heures maximum (auparavant en mémoire seulement), sans frais supplémentaires – les requêtes répétées coûtent moins cher, mais vos données sont conservées plus longtemps. Les projets bénéficiant d'une exception « zéro conservation des données » sont exclus ; vérifiez vos réglages si vous envoyez des données sensibles.</span>
-  <span class="lc lang-it">I modelli Gemini 4 possono ora conservare le parti dei prompt in cache su disco cifrato fino a 12 ore (prima solo in memoria), senza costi aggiuntivi – le richieste ripetute costano meno, ma i dati vengono conservati più a lungo. Sono esclusi i progetti con un'eccezione approvata di «zero conservazione dei dati»; verificare le impostazioni se si inviano dati sensibili.</span>
-  <span class="lc lang-zh">Gemini 4 模型现可将提示词的缓存部分以加密形式存储在磁盘上最长 12 小时（此前仅存于内存），且不额外收费——重复请求更便宜，但数据保留时间更长。已获批「零数据保留」例外的项目不受影响；如发送敏感数据，请检查相关设置。</span>
+  <span class="lc lang-en">Gemini 4 models can now keep reused parts of requests in encrypted disk storage for up to 12 hours, rather than in memory only, so repeat queries run faster and cheaper at no extra charge. Projects with an approved zero-data-retention exception stay on memory-only caching. For users: relevant for data-protection reviews – check your project's retention terms before sending sensitive data.</span>
+  <span class="lc lang-de">Gemini-4-Modelle können wiederverwendete Teile von Anfragen nun bis zu 12 Stunden verschlüsselt auf Datenträgern speichern statt nur im Arbeitsspeicher, damit wiederholte Anfragen schneller und günstiger laufen – ohne Aufpreis. Projekte mit genehmigter Ausnahme für «Null-Datenaufbewahrung» bleiben beim reinen Arbeitsspeicher-Caching. Für Nutzende: relevant für Datenschutzprüfungen – vor dem Senden sensibler Daten die Aufbewahrungsbedingungen des eigenen Projekts prüfen.</span>
+  <span class="lc lang-fr">Les modèles Gemini 4 peuvent désormais conserver les parties réutilisées des requêtes dans un stockage disque chiffré jusqu'à 12 heures, et non plus seulement en mémoire, pour accélérer et réduire le coût des requêtes répétées, sans frais supplémentaires. Les projets disposant d'une exception approuvée de « conservation zéro des données » restent sur un cache en mémoire uniquement. Pour les utilisateurs : à prendre en compte dans les analyses de protection des données – vérifiez les conditions de conservation de votre projet avant d'envoyer des données sensibles.</span>
+  <span class="lc lang-it">I modelli Gemini 4 possono ora conservare le parti riutilizzate delle richieste in archiviazione su disco cifrata fino a 12 ore, invece che solo in memoria, così le richieste ripetute sono più rapide ed economiche, senza costi aggiuntivi. I progetti con un'eccezione approvata di «conservazione zero dei dati» restano sulla cache solo in memoria. Per gli utenti: rilevante per le valutazioni di protezione dei dati – verificare i termini di conservazione del proprio progetto prima di inviare dati sensibili.</span>
+  <span class="lc lang-zh">Gemini 4 模型现在可将请求中重复使用的部分以加密方式存储在磁盘上，最长 12 小时（此前仅存于内存），使重复查询更快、更便宜，且不额外收费。已获批「零数据保留」例外的项目仍只使用内存缓存。对用户而言：与数据保护评估相关——发送敏感数据前，请先确认所在项目的数据保留条款。</span>
   <br><a class="news-source" href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">Anthropic — file checks for Claude Enterprise uploads</span>
-  <span class="tag-old">2026-12-04</span>
-  <br>
-  <span class="lc lang-en">Claude Enterprise organisations can now connect their own security server (beta) to allow or block files that staff upload to claude.ai before the files are stored – a way to stop patient data or confidential documents reaching the chat.</span>
-  <span class="lc lang-de">Claude-Enterprise-Organisationen können nun ihren eigenen Sicherheitsserver anbinden (Beta), der von Mitarbeitenden auf claude.ai hochgeladene Dateien vor dem Speichern zulässt oder blockiert – eine Möglichkeit, Patientendaten oder vertrauliche Dokumente aus dem Chat fernzuhalten.</span>
-  <span class="lc lang-fr">Les organisations Claude Enterprise peuvent désormais brancher leur propre serveur de sécurité (bêta) pour autoriser ou bloquer les fichiers que le personnel téléverse sur claude.ai avant leur stockage – un moyen d'empêcher des données de patients ou des documents confidentiels d'arriver dans le chat.</span>
-  <span class="lc lang-it">Le organizzazioni Claude Enterprise possono ora collegare il proprio server di sicurezza (beta) per consentire o bloccare i file che il personale carica su claude.ai prima che vengano salvati – un modo per evitare che dati dei pazienti o documenti riservati finiscano nella chat.</span>
-  <span class="lc lang-zh">Claude Enterprise 组织现可接入自己的安全服务器（测试版），在员工上传到 claude.ai 的文件被存储之前予以放行或拦截——可防止患者数据或机密文件进入对话。</span>
-  <br><a class="news-source" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-</div>
+</div></div>
       </div>
       <div class="news-card cat-features">
         <div class="news-card-header" data-i18n="cat_features">New features and upgrades</div>
-        <div class="news-card-body">
-<div class="news-item">
-  <span class="news-company">OpenAI — ChatGPT ‘dots’ arrive in Switzerland</span>
+        <div class="news-card-body"><div class="news-item">
+  <span class="news-company">OpenAI — ChatGPT dots reach Switzerland, UK and EEA</span>
   <span class="tag-old">2026-12-02</span>
   <br>
-  <span class="lc lang-en">‘Dots’ – ChatGPT's proactive assistants that keep working between conversations, for example tracking prices or spotting schedule conflicts – are now on ChatGPT Plus worldwide and available in the EEA, the UK and Switzerland. Before turning one on, think about which accounts and data you let it watch.</span>
-  <span class="lc lang-de">«Dots» – proaktive ChatGPT-Assistenten, die zwischen Unterhaltungen weiterarbeiten, etwa Preise oder Terminkonflikte im Blick behalten – gibt es nun weltweit in ChatGPT Plus sowie im EWR, im Vereinigten Königreich und in der Schweiz. Vor dem Einschalten überlegen, welche Konten und Daten der Dot beobachten darf.</span>
-  <span class="lc lang-fr">Les « dots » – assistants proactifs de ChatGPT qui continuent à travailler entre les conversations, par exemple pour suivre des prix ou repérer des conflits d'agenda – sont désormais proposés sur ChatGPT Plus dans le monde entier, y compris dans l'EEE, au Royaume-Uni et en Suisse. Avant d'en activer un, réfléchissez aux comptes et données que vous le laissez surveiller.</span>
-  <span class="lc lang-it">I «dots» – assistenti proattivi di ChatGPT che continuano a lavorare tra una conversazione e l'altra, ad esempio seguendo prezzi o conflitti di agenda – sono ora disponibili su ChatGPT Plus in tutto il mondo, anche nel SEE, nel Regno Unito e in Svizzera. Prima di attivarne uno, valutare quali account e dati gli si lascia monitorare.</span>
-  <span class="lc lang-zh">「dots」是 ChatGPT 的主动式助手，可在对话之间持续工作，例如跟踪价格或发现日程冲突。现已面向全球 ChatGPT Plus 用户开放，并覆盖欧洲经济区、英国和瑞士。启用前，请想清楚允许它监控哪些账户和数据。</span>
-  <br><a class="news-source" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank"><span data-i18n="source_link">Source →</span></a>
+  <span class="lc lang-en">OpenAI's 'dots' – a proactive ChatGPT assistant that keeps working between conversations, for example flagging a schedule clash – is now open to Plus users in supported regions and to Pro users in Switzerland, the UK and the European Economic Area. With your approval it can also sign in to websites using saved passwords. For users: convenient, but think carefully before giving it access to work accounts.</span>
+  <span class="lc lang-de">Die «dots» von OpenAI – ein proaktiver ChatGPT-Assistent, der zwischen Unterhaltungen weiterarbeitet und etwa auf Terminkonflikte hinweist – stehen nun Plus-Nutzenden in unterstützten Regionen sowie Pro-Nutzenden in der Schweiz, im Vereinigten Königreich und im Europäischen Wirtschaftsraum offen. Mit Ihrer Zustimmung kann er sich auch mit gespeicherten Passwörtern auf Websites anmelden. Für Nutzende: praktisch, aber gut überlegen, bevor man ihm Zugang zu dienstlichen Konten gibt.</span>
+  <span class="lc lang-fr">Les « dots » d'OpenAI – un assistant ChatGPT proactif qui continue de travailler entre les conversations, par exemple en signalant un conflit d'agenda – sont désormais ouverts aux utilisateurs Plus dans les régions prises en charge et aux utilisateurs Pro en Suisse, au Royaume-Uni et dans l'Espace économique européen. Avec votre accord, il peut aussi se connecter à des sites avec des mots de passe enregistrés. Pour les utilisateurs : pratique, mais réfléchissez bien avant de lui donner accès à des comptes professionnels.</span>
+  <span class="lc lang-it">I «dots» di OpenAI – un assistente ChatGPT proattivo che continua a lavorare tra una conversazione e l'altra, ad esempio segnalando un conflitto di calendario – sono ora disponibili per gli utenti Plus nelle regioni supportate e per gli utenti Pro in Svizzera, Regno Unito e Spazio economico europeo. Con il vostro consenso può anche accedere a siti web con le password salvate. Per gli utenti: comodo, ma conviene riflettere prima di dargli accesso ad account di lavoro.</span>
+  <span class="lc lang-zh">OpenAI 的「dots」——一种在对话之间持续工作的主动型 ChatGPT 助手，例如提醒日程冲突——现已向受支持地区的 Plus 用户以及瑞士、英国和欧洲经济区的 Pro 用户开放。经你批准后，它还能用已保存的密码登录网站。对用户而言：很方便，但在授权其访问工作账户前应慎重考虑。</span>
+  <br><a class="news-source" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">Mistral AI — GLM-5.4 hosted in Europe on Mistral Cloud</span>
-  <span class="tag-old">2026-12-02</span>
-  <br>
-  <span class="lc lang-en">Z.ai's flagship coding and agent model GLM-5.4 (image input, 1-million-token context) is now available on Mistral Cloud and runs on Mistral's European infrastructure – a way to try a leading Chinese model without sending data to servers in China.</span>
-  <span class="lc lang-de">Das Spitzenmodell GLM-5.4 von Z.ai für Programmierung und Agenten (Bildeingabe, Kontext von 1 Mio. Tokens) ist nun auf Mistral Cloud verfügbar und läuft auf Mistrals europäischer Infrastruktur – so lässt sich ein führendes chinesisches Modell testen, ohne Daten an Server in China zu senden.</span>
-  <span class="lc lang-fr">GLM-5.4, le modèle phare de Z.ai pour le code et les agents (entrée image, contexte de 1 M de tokens), est désormais disponible sur Mistral Cloud et tourne sur l'infrastructure européenne de Mistral – un moyen d'essayer un grand modèle chinois sans envoyer de données vers des serveurs en Chine.</span>
-  <span class="lc lang-it">GLM-5.4, il modello di punta di Z.ai per programmazione e agenti (input di immagini, contesto da 1 milione di token), è ora disponibile su Mistral Cloud e gira sull'infrastruttura europea di Mistral – un modo per provare un modello cinese di punta senza inviare dati a server in Cina.</span>
-  <span class="lc lang-zh">智谱 Z.ai 面向编程和智能体的旗舰模型 GLM-5.4（支持图像输入、100 万 token 上下文）现已上线 Mistral Cloud，运行于 Mistral 的欧洲基础设施上——无需将数据发送至中国境内服务器即可试用这一领先的中国模型。</span>
-  <br><a class="news-source" href="https://mistral.ai/news/glm-5-4/" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">Mistral AI — Vibe Slides (public preview)</span>
+  <span class="news-company">Mistral — Vibe Slides</span>
   <span class="tag-old">2026-12-03</span>
   <br>
-  <span class="lc lang-en">Describe a presentation and Vibe builds it as a real PowerPoint, PDF or Google Slides file that you can refine in the same place. Worth testing for first drafts of talks – check templates and facts before presenting.</span>
-  <span class="lc lang-de">Präsentation beschreiben, und Vibe erstellt sie als echte PowerPoint-, PDF- oder Google-Slides-Datei, die sich am selben Ort weiter bearbeiten lässt. Einen Test wert für erste Vortragsentwürfe – Vorlagen und Fakten vor dem Präsentieren prüfen.</span>
-  <span class="lc lang-fr">Décrivez une présentation et Vibe la produit sous forme de vrai fichier PowerPoint, PDF ou Google Slides, à affiner au même endroit. À tester pour les premiers jets d'exposés – vérifiez modèles graphiques et faits avant de présenter.</span>
-  <span class="lc lang-it">Descrivi una presentazione e Vibe la crea come vero file PowerPoint, PDF o Google Slides, da rifinire nello stesso posto. Da provare per le prime bozze di interventi – verificare modelli grafici e contenuti prima di presentare.</span>
-  <span class="lc lang-zh">描述你想要的演示文稿，Vibe 即可生成真正的 PowerPoint、PDF 或 Google 幻灯片文件，并可在同一界面继续修改。适合用于演讲初稿——正式展示前请核对模板和内容事实。</span>
-  <br><a class="news-source" href="https://docs.mistral.ai/resources/release-notes/vibe-slides-public-preview" target="_blank"><span data-i18n="source_link">Source →</span></a>
+  <span class="lc lang-en">Mistral added Vibe Slides to its Vibe Work product: it generates, refines and delivers PowerPoint decks from your instructions. For users: a quicker first draft of a presentation – the content still needs checking for accuracy.</span>
+  <span class="lc lang-de">Mistral hat sein Produkt Vibe Work um Vibe Slides ergänzt: Es erstellt, überarbeitet und liefert PowerPoint-Präsentationen nach Ihren Anweisungen. Für Nutzende: ein schnellerer erster Entwurf – der Inhalt muss weiterhin auf Richtigkeit geprüft werden.</span>
+  <span class="lc lang-fr">Mistral a ajouté Vibe Slides à son produit Vibe Work : il génère, affine et livre des présentations PowerPoint à partir de vos instructions. Pour les utilisateurs : un premier jet plus rapide – le contenu doit toujours être vérifié.</span>
+  <span class="lc lang-it">Mistral ha aggiunto Vibe Slides al suo prodotto Vibe Work: genera, perfeziona e consegna presentazioni PowerPoint a partire dalle vostre istruzioni. Per gli utenti: una prima bozza più rapida – il contenuto va comunque verificato.</span>
+  <span class="lc lang-zh">Mistral 在其 Vibe Work 产品中新增 Vibe Slides，可根据你的指令生成、完善并交付 PowerPoint 演示文稿。对用户而言：能更快得到演示初稿——内容仍需核实准确性。</span>
+  <br><a class="news-source" href="https://docs.mistral.ai/getting-started/changelog/" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
 <div class="news-item">
   <span class="news-company">Anthropic — Claude Managed Agents on Amazon Bedrock</span>
   <span class="tag-old">2026-12-01</span>
   <br>
-  <span class="lc lang-en">Anthropic's hosted agent service is now in beta on Amazon Bedrock, run and billed by AWS, with access controlled through AWS accounts. For institutions with an AWS contract, this can simplify procurement and keep agent workloads inside an existing cloud agreement.</span>
-  <span class="lc lang-de">Anthropics gehosteter Agentendienst ist nun als Beta auf Amazon Bedrock verfügbar, betrieben und abgerechnet von AWS, mit Zugriffssteuerung über AWS-Konten. Für Institutionen mit AWS-Vertrag kann das die Beschaffung vereinfachen und Agenten-Workloads im bestehenden Cloud-Vertrag halten.</span>
-  <span class="lc lang-fr">Le service d'agents hébergés d'Anthropic est désormais en bêta sur Amazon Bedrock, exploité et facturé par AWS, avec un accès géré par les comptes AWS. Pour les institutions disposant d'un contrat AWS, cela peut simplifier les achats et garder les agents dans un accord cloud existant.</span>
-  <span class="lc lang-it">Il servizio di agenti ospitati di Anthropic è ora in beta su Amazon Bedrock, gestito e fatturato da AWS, con accesso controllato tramite account AWS. Per le istituzioni con un contratto AWS può semplificare gli acquisti e mantenere gli agenti all'interno di un accordo cloud esistente.</span>
-  <span class="lc lang-zh">Anthropic 的托管智能体服务现已在 Amazon Bedrock 上推出测试版，由 AWS 运营和计费，并通过 AWS 账户控制访问权限。对于已有 AWS 合同的机构，这可以简化采购流程，并让智能体工作负载保留在现有云协议之内。</span>
+  <span class="lc lang-en">Anthropic launched Claude Managed Agents in beta on Amazon Bedrock: Amazon runs the service, bills the usage and controls access. For users: organisations already on Amazon's cloud can build Claude-based assistants that carry out multi-step tasks within their existing setup and billing.</span>
+  <span class="lc lang-de">Anthropic hat Claude Managed Agents als Beta auf Amazon Bedrock lanciert: Amazon betreibt den Dienst, rechnet die Nutzung ab und steuert den Zugriff. Für Nutzende: Organisationen, die bereits Amazons Cloud nutzen, können Claude-basierte Assistenten für mehrstufige Aufgaben innerhalb ihrer bestehenden Umgebung und Abrechnung aufbauen.</span>
+  <span class="lc lang-fr">Anthropic a lancé Claude Managed Agents en version bêta sur Amazon Bedrock : Amazon exploite le service, facture l'utilisation et contrôle les accès. Pour les utilisateurs : les organisations déjà sur le cloud d'Amazon peuvent créer des assistants basés sur Claude qui exécutent des tâches en plusieurs étapes, dans leur environnement et leur facturation existants.</span>
+  <span class="lc lang-it">Anthropic ha lanciato Claude Managed Agents in beta su Amazon Bedrock: Amazon gestisce il servizio, fattura l'utilizzo e controlla gli accessi. Per gli utenti: le organizzazioni già sul cloud di Amazon possono creare assistenti basati su Claude che svolgono compiti in più passaggi, nel proprio ambiente e con la fatturazione esistente.</span>
+  <span class="lc lang-zh">Anthropic 在 Amazon Bedrock 上推出 Claude Managed Agents 测试版：由 Amazon 运营服务、计费并管控访问。对用户而言：已在使用 Amazon 云的机构，可在现有环境和计费体系内构建执行多步骤任务的 Claude 助手。</span>
   <br><a class="news-source" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-</div>
+</div></div>
       </div>
       <div class="news-card cat-company">
         <div class="news-card-header" data-i18n="cat_company">Company news</div>
-        <div class="news-card-body">
-<div class="news-item">
-  <span class="news-company">Anthropic — trial of coding agents in social science</span>
+        <div class="news-card-body"><div class="news-item">
+  <span class="news-company">OpenAI — Millennium agreement</span>
   <br>
-  <span class="lc lang-en">In a randomised trial, 400 social scientists were given Claude Code. They used AI more for data cleaning, analysis and robustness checks and started 14% more empirical projects, but after six months had not submitted more papers, and an automated grader rated their work on par with the control group. Researchers named data access and writing – not coding – as the main bottlenecks. A sober benchmark for AI adoption plans in research.</span>
-  <span class="lc lang-de">In einer randomisierten Studie erhielten 400 Forschende aus den Sozialwissenschaften Claude Code. Sie nutzten KI häufiger für Datenbereinigung, Analyse und Robustheitsprüfungen und begannen 14 % mehr empirische Projekte, reichten nach sechs Monaten aber nicht mehr Artikel ein; ein automatischer Bewerter stufte ihre Arbeit gleich ein wie die der Kontrollgruppe. Als Hauptengpässe nannten die Forschenden Datenzugang und Schreiben – nicht das Programmieren. Ein nüchterner Massstab für KI-Einführungspläne in der Forschung.</span>
-  <span class="lc lang-fr">Dans un essai randomisé, 400 chercheurs en sciences sociales ont reçu Claude Code. Ils ont davantage utilisé l'IA pour nettoyer les données, analyser et vérifier la robustesse, et lancé 14 % de projets empiriques en plus, mais n'avaient pas soumis plus d'articles après six mois ; un évaluateur automatique a jugé leur travail équivalent à celui du groupe témoin. Les chercheurs citent l'accès aux données et la rédaction – pas le code – comme principaux freins. Un repère sobre pour planifier l'adoption de l'IA en recherche.</span>
-  <span class="lc lang-it">In uno studio randomizzato, 400 ricercatori di scienze sociali hanno ricevuto Claude Code. Hanno usato di più l'IA per pulizia dei dati, analisi e controlli di robustezza e avviato il 14% in più di progetti empirici, ma dopo sei mesi non avevano presentato più articoli; un valutatore automatico ha giudicato il loro lavoro alla pari del gruppo di controllo. I ricercatori indicano accesso ai dati e scrittura – non la programmazione – come principali ostacoli. Un riferimento sobrio per pianificare l'adozione dell'IA nella ricerca.</span>
-  <span class="lc lang-zh">在一项随机对照试验中，400 名社会科学研究人员获得了 Claude Code。他们更多地将 AI 用于数据清理、分析和稳健性检验，开展的实证项目多出 14%，但六个月后提交的论文并未增加，自动评分器对其工作的评分与对照组持平。研究人员认为主要瓶颈是数据获取和写作，而非编程。这为科研机构规划 AI 应用提供了一个冷静的参照。</span>
-  <br><a class="news-source" href="https://www.anthropic.com/research/social-science-rct" target="_blank"><span data-i18n="source_link">Source →</span></a>
+  <span class="lc lang-en">Investment firm Millennium signed a multi-year agreement with OpenAI to widen its staff's access to ChatGPT, Codex and support from OpenAI engineers. For users: a sign of how quickly large financial firms are adopting the newest models for research and analysis.</span>
+  <span class="lc lang-de">Die Investmentfirma Millennium hat mit OpenAI eine mehrjährige Vereinbarung geschlossen, um ihren Mitarbeitenden breiteren Zugang zu ChatGPT, Codex und zur Unterstützung durch OpenAI-Ingenieure zu geben. Für Nutzende: ein Zeichen, wie schnell grosse Finanzfirmen die neuesten Modelle für Recherche und Analyse einsetzen.</span>
+  <span class="lc lang-fr">La société d'investissement Millennium a signé un accord pluriannuel avec OpenAI pour élargir l'accès de ses équipes à ChatGPT, Codex et à l'appui des ingénieurs d'OpenAI. Pour les utilisateurs : un signe de la rapidité avec laquelle les grandes sociétés financières adoptent les modèles les plus récents pour la recherche et l'analyse.</span>
+  <span class="lc lang-it">La società d'investimento Millennium ha firmato un accordo pluriennale con OpenAI per ampliare l'accesso del proprio personale a ChatGPT, Codex e al supporto degli ingegneri di OpenAI. Per gli utenti: un segnale della rapidità con cui le grandi società finanziarie adottano i modelli più recenti per ricerca e analisi.</span>
+  <span class="lc lang-zh">投资公司 Millennium 与 OpenAI 签署多年期协议，扩大员工使用 ChatGPT、Codex 及 OpenAI 工程师支持的范围。对用户而言：表明大型金融机构正迅速将最新模型用于研究和分析。</span>
+  <br><a class="news-source" href="https://openai.com/index/millennium-expands-openai-access/" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">Anthropic — Jared Kaplan on pacing the frontier</span>
-  <span class="tag-old">2026-12-04</span>
-  <br>
-  <span class="lc lang-en">Co-founder Jared Kaplan published Anthropic's pretraining loss curve and discussed whether labs could agree shared capability limits based on such measures – and not cross them until they can understand and monitor model behaviour. An early sign of labs discussing voluntary brakes on frontier AI.</span>
-  <span class="lc lang-de">Mitgründer Jared Kaplan veröffentlichte Anthropics Verlustkurve aus dem Vortraining und diskutierte, ob Labore anhand solcher Messgrössen gemeinsame Fähigkeitsgrenzen vereinbaren könnten – und sie erst überschreiten, wenn sie das Modellverhalten verstehen und überwachen können. Ein frühes Zeichen, dass Labore über freiwillige Bremsen für Frontier-KI sprechen.</span>
-  <span class="lc lang-fr">Le cofondateur Jared Kaplan a publié la courbe de perte de pré-entraînement d'Anthropic et examiné si les laboratoires pourraient convenir de limites communes de capacité fondées sur de telles mesures – et ne pas les franchir tant qu'ils ne savent pas comprendre et surveiller le comportement des modèles. Un signe précoce que les laboratoires envisagent des freins volontaires à l'IA de pointe.</span>
-  <span class="lc lang-it">Il cofondatore Jared Kaplan ha pubblicato la curva di loss del pre-addestramento di Anthropic e discusso se i laboratori potrebbero concordare limiti comuni di capacità basati su tali misure – e non superarli finché non sapranno comprendere e monitorare il comportamento dei modelli. Un primo segnale che i laboratori discutono freni volontari all'IA di frontiera.</span>
-  <span class="lc lang-zh">联合创始人 Jared Kaplan 公布了 Anthropic 的预训练损失曲线，并探讨各实验室能否基于此类指标商定共同的能力上限——在能够理解和监控模型行为之前不予突破。这是各实验室讨论对前沿 AI 自愿「踩刹车」的早期信号。</span>
-  <br><a class="news-source" href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">OpenAI — business demand for reasoning models triples</span>
+  <span class="news-company">OpenAI — Salesforce partnership</span>
   <span class="tag-old">2026-12-02</span>
   <br>
-  <span class="lc lang-en">OpenAI's economic research team reports that business users now send three times as many requests to large reasoning models as they did seven months ago – organisations are moving harder, longer tasks to the most capable (and costlier) models.</span>
-  <span class="lc lang-de">Das Wirtschaftsforschungsteam von OpenAI berichtet, dass Geschäftskunden heute dreimal so viele Anfragen an grosse Reasoning-Modelle senden wie vor sieben Monaten – Organisationen verlagern schwierigere, längere Aufgaben auf die leistungsfähigsten (und teureren) Modelle.</span>
-  <span class="lc lang-fr">L'équipe de recherche économique d'OpenAI indique que les utilisateurs professionnels envoient aujourd'hui trois fois plus de requêtes aux grands modèles de raisonnement qu'il y a sept mois – les organisations confient des tâches plus longues et plus difficiles aux modèles les plus performants (et les plus chers).</span>
-  <span class="lc lang-it">Il team di ricerca economica di OpenAI riferisce che gli utenti aziendali inviano oggi tre volte più richieste ai grandi modelli di ragionamento rispetto a sette mesi fa – le organizzazioni affidano compiti più lunghi e difficili ai modelli più capaci (e più costosi).</span>
-  <span class="lc lang-zh">OpenAI 经济研究团队报告称，企业用户向大型推理模型发送的请求量是七个月前的三倍——各机构正把更难、更长的任务交给能力最强（也更昂贵）的模型。</span>
-  <br><a class="news-source" href="https://openai.com/index/the-demand-for-frontier-intelligence/" target="_blank"><span data-i18n="source_link">Source →</span></a>
+  <span class="lc lang-en">OpenAI and Salesforce expanded their partnership: teams can run Salesforce sales and marketing workflows inside ChatGPT and dots, under Salesforce's existing permissions, and Salesforce will build more products on OpenAI models. For users: AI assistants are reaching further into the business software people already use.</span>
+  <span class="lc lang-de">OpenAI und Salesforce bauen ihre Partnerschaft aus: Teams können Vertriebs- und Marketingabläufe von Salesforce direkt in ChatGPT und dots ausführen – mit den bestehenden Salesforce-Berechtigungen –, und Salesforce baut mehr Produkte auf OpenAI-Modellen. Für Nutzende: KI-Assistenten greifen immer weiter in bereits genutzte Unternehmenssoftware hinein.</span>
+  <span class="lc lang-fr">OpenAI et Salesforce élargissent leur partenariat : les équipes peuvent exécuter des processus commerciaux et marketing de Salesforce dans ChatGPT et les dots, avec les autorisations Salesforce existantes, et Salesforce développera davantage de produits sur les modèles d'OpenAI. Pour les utilisateurs : les assistants IA s'intègrent de plus en plus aux logiciels professionnels déjà utilisés.</span>
+  <span class="lc lang-it">OpenAI e Salesforce ampliano la loro partnership: i team possono eseguire flussi di vendita e marketing di Salesforce direttamente in ChatGPT e nei dots, con i permessi Salesforce esistenti, e Salesforce costruirà più prodotti sui modelli OpenAI. Per gli utenti: gli assistenti IA entrano sempre più nei software aziendali già in uso.</span>
+  <span class="lc lang-zh">OpenAI 与 Salesforce 扩大合作：团队可在 ChatGPT 和 dots 中直接运行 Salesforce 的销售和营销流程，沿用 Salesforce 现有权限；Salesforce 也将基于 OpenAI 模型开发更多产品。对用户而言：AI 助手正更深入地接入人们已在使用的企业软件。</span>
+  <br><a class="news-source" href="https://openai.com/index/expanding-our-salesforce-partnership" target="_blank"><span data-i18n="source_link">Source →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">OpenAI — wider AWS partnership at re:Invent</span>
+  <span class="news-company">OpenAI — AWS partnership at re:Invent</span>
   <span class="tag-old">2026-12-01</span>
   <br>
-  <span class="lc lang-en">OpenAI models and Codex are now offered more widely on Amazon Bedrock, including cyber-defence models for eligible AWS customers and a public preview of managed agents. Institutions already on AWS get another route to OpenAI models under their existing cloud contract.</span>
-  <span class="lc lang-de">OpenAI-Modelle und Codex sind nun breiter auf Amazon Bedrock verfügbar, darunter Modelle zur Cyberabwehr für berechtigte AWS-Kunden und eine öffentliche Vorschau verwalteter Agenten. Institutionen mit AWS erhalten so einen weiteren Weg zu OpenAI-Modellen im bestehenden Cloud-Vertrag.</span>
-  <span class="lc lang-fr">Les modèles d'OpenAI et Codex sont désormais plus largement proposés sur Amazon Bedrock, dont des modèles de cyberdéfense pour les clients AWS éligibles et un aperçu public d'agents gérés. Les institutions déjà sur AWS disposent d'une autre voie d'accès aux modèles OpenAI dans leur contrat cloud existant.</span>
-  <span class="lc lang-it">I modelli OpenAI e Codex sono ora offerti più ampiamente su Amazon Bedrock, tra cui modelli di difesa informatica per i clienti AWS idonei e un'anteprima pubblica di agenti gestiti. Le istituzioni già su AWS hanno un'altra via d'accesso ai modelli OpenAI nel loro contratto cloud esistente.</span>
-  <span class="lc lang-zh">OpenAI 模型和 Codex 现已在 Amazon Bedrock 上更广泛提供，包括面向符合条件的 AWS 客户的网络防御模型，以及托管智能体的公开预览。已使用 AWS 的机构可借助现有云合同多一条使用 OpenAI 模型的途径。</span>
+  <span class="lc lang-en">OpenAI and Amazon Web Services expanded their partnership with OpenAI cyber-defence models on Amazon Bedrock, credits for eligible customers and joint engineering support. For users: more ways to use OpenAI models inside Amazon's cloud, where some institutions already host their data.</span>
+  <span class="lc lang-de">OpenAI und Amazon Web Services erweitern ihre Partnerschaft um Cyberabwehr-Modelle von OpenAI auf Amazon Bedrock, Guthaben für berechtigte Kunden und gemeinsame technische Unterstützung. Für Nutzende: mehr Möglichkeiten, OpenAI-Modelle in Amazons Cloud zu nutzen, in der manche Institutionen ihre Daten bereits hosten.</span>
+  <span class="lc lang-fr">OpenAI et Amazon Web Services élargissent leur partenariat avec des modèles de cyberdéfense d'OpenAI sur Amazon Bedrock, des crédits pour les clients éligibles et un appui technique conjoint. Pour les utilisateurs : davantage de moyens d'utiliser les modèles d'OpenAI dans le cloud d'Amazon, où certaines institutions hébergent déjà leurs données.</span>
+  <span class="lc lang-it">OpenAI e Amazon Web Services ampliano la loro partnership con modelli di difesa informatica di OpenAI su Amazon Bedrock, crediti per i clienti idonei e supporto tecnico congiunto. Per gli utenti: più modi per usare i modelli OpenAI nel cloud di Amazon, dove alcune istituzioni ospitano già i propri dati.</span>
+  <span class="lc lang-zh">OpenAI 与 Amazon Web Services 扩大合作，在 Amazon Bedrock 上提供 OpenAI 网络防御模型，为符合条件的客户提供额度，并提供联合工程支持。对用户而言：可在 Amazon 云中以更多方式使用 OpenAI 模型，而部分机构已将数据托管于此。</span>
   <br><a class="news-source" href="https://openai.com/index/openai-aws-reinvent-2026/" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">DeepSeek — DeepInfer adds Huawei Ascend support</span>
-  <span class="tag-old">2026-12-01</span>
-  <br>
-  <span class="lc lang-en">DeepSeek updated its open-source inference software DeepInfer (Apache 2.0) with the code paths it uses to run DeepSeek V4.1 Flash on Huawei Ascend chips as well as Nvidia GPUs – a sign that Chinese labs are reducing their dependence on Nvidia hardware.</span>
-  <span class="lc lang-de">DeepSeek hat seine Open-Source-Inferenzsoftware DeepInfer (Apache 2.0) um den Code erweitert, mit dem DeepSeek V4.1 Flash auf Huawei-Ascend-Chips sowie auf Nvidia-GPUs läuft – ein Zeichen, dass chinesische Labore ihre Abhängigkeit von Nvidia-Hardware verringern.</span>
-  <span class="lc lang-fr">DeepSeek a mis à jour son logiciel d'inférence open source DeepInfer (Apache 2.0) avec le code qui fait tourner DeepSeek V4.1 Flash sur les puces Huawei Ascend ainsi que sur les GPU Nvidia – signe que les laboratoires chinois réduisent leur dépendance au matériel Nvidia.</span>
-  <span class="lc lang-it">DeepSeek ha aggiornato il suo software di inferenza open source DeepInfer (Apache 2.0) con il codice che esegue DeepSeek V4.1 Flash sui chip Huawei Ascend oltre che sulle GPU Nvidia – segno che i laboratori cinesi stanno riducendo la dipendenza dall'hardware Nvidia.</span>
-  <span class="lc lang-zh">DeepSeek 更新了其开源推理软件 DeepInfer（Apache 2.0），加入了在华为昇腾芯片及英伟达 GPU 上运行 DeepSeek V4.1 Flash 的代码——这表明中国实验室正在降低对英伟达硬件的依赖。</span>
-  <br><a class="news-source" href="https://github.com/deepseek-ai/DeepInfer" target="_blank"><span data-i18n="source_link">Source →</span></a>
-</div>
-</div>
+</div></div>
       </div>
       <div class="news-card cat-github">
         <div class="news-card-header" data-i18n="cat_github">Trending GitHub AI tools</div>
-        <div class="news-card-body">
-<div class="news-item">
+        <div class="news-card-body"><div class="news-item">
   <span class="news-company">stablyai/orca</span>
-  <span class="repo-stars">★ 164,859</span>
+  <span class="repo-stars">★ 165,644</span>
   <br>
-  <span class="lc lang-en">Runs a fleet of AI coding agents (Claude Code, Codex, Grok and others) on your own subscriptions, from desktop, mobile or a remote machine. About 15,900 new stars this week.</span>
-  <span class="lc lang-de">Steuert eine ganze Flotte von KI-Coding-Agenten (Claude Code, Codex, Grok u. a.) mit den eigenen Abos – vom Desktop, Handy oder einem entfernten Rechner. Rund 15.900 neue Sterne diese Woche.</span>
-  <span class="lc lang-fr">Pilote une flotte d'agents de code IA (Claude Code, Codex, Grok et d'autres) avec vos propres abonnements, depuis un ordinateur, un mobile ou une machine distante. Environ 15 900 nouvelles étoiles cette semaine.</span>
-  <span class="lc lang-it">Gestisce una flotta di agenti di programmazione IA (Claude Code, Codex, Grok e altri) con i propri abbonamenti, da desktop, mobile o macchina remota. Circa 15.900 nuove stelle questa settimana.</span>
-  <span class="lc lang-zh">用你自己的订阅同时调度一组 AI 编程智能体（Claude Code、Codex、Grok 等），支持桌面、手机和远程运行。本周新增约 15,900 颗星。</span>
+  <span class="lc lang-en">App for desktop, mobile and remote use that runs several AI coding assistants (such as Claude Code or Codex) side by side on your own subscription – like coordinating a small team of AI helpers. About 15,900 new stars this week.</span>
+  <span class="lc lang-de">App für Desktop, Mobilgerät und Fernzugriff, die mehrere KI-Programmierassistenten (etwa Claude Code oder Codex) parallel über das eigene Abonnement laufen lässt – wie ein kleines Team von KI-Helfern. Rund 15.900 neue Sterne diese Woche.</span>
+  <span class="lc lang-fr">Application pour ordinateur, mobile et accès à distance qui fait travailler plusieurs assistants de programmation IA (comme Claude Code ou Codex) en parallèle avec votre propre abonnement – comme une petite équipe d'aides IA. Environ 15 900 nouvelles étoiles cette semaine.</span>
+  <span class="lc lang-it">App per desktop, mobile e uso remoto che fa lavorare in parallelo più assistenti di programmazione IA (come Claude Code o Codex) con il proprio abbonamento – come una piccola squadra di aiutanti IA. Circa 15.900 nuove stelle questa settimana.</span>
+  <span class="lc lang-zh">可在桌面、移动端和远程使用的应用，用自己的订阅同时运行多个 AI 编程助手（如 Claude Code 或 Codex）——就像协调一支小型 AI 助手团队。本周新增约 15,900 颗星。</span>
   <br><a class="news-source" href="https://github.com/stablyai/orca" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">Niko1221/Strata</span>
-  <span class="repo-stars">★ 56,996</span>
-  <br>
-  <span class="lc lang-en">One-click installer and inference engine for running large AI models on ordinary Windows, Linux and Mac computers with Intel, AMD, Nvidia or Apple chips – keeps data on your own machine. About 2,850 new stars in a day.</span>
-  <span class="lc lang-de">Ein-Klick-Installation und Inferenz-Engine, um grosse KI-Modelle auf gewöhnlichen Windows-, Linux- und Mac-Rechnern mit Intel-, AMD-, Nvidia- oder Apple-Chips zu betreiben – die Daten bleiben auf dem eigenen Gerät. Rund 2.850 neue Sterne an einem Tag.</span>
-  <span class="lc lang-fr">Installation en un clic et moteur d'inférence pour faire tourner de grands modèles d'IA sur des ordinateurs Windows, Linux et Mac ordinaires (puces Intel, AMD, Nvidia ou Apple) – les données restent sur votre machine. Environ 2 850 nouvelles étoiles en un jour.</span>
-  <span class="lc lang-it">Installazione con un clic e motore di inferenza per eseguire grandi modelli di IA su normali computer Windows, Linux e Mac con chip Intel, AMD, Nvidia o Apple – i dati restano sul proprio computer. Circa 2.850 nuove stelle in un giorno.</span>
-  <span class="lc lang-zh">一键安装的推理引擎，可在搭载 Intel、AMD、英伟达或苹果芯片的普通 Windows、Linux 和 Mac 电脑上运行大型 AI 模型——数据留在本机。单日新增约 2,850 颗星。</span>
-  <br><a class="news-source" href="https://github.com/Niko1221/Strata" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
-</div>
-<div class="news-item">
-  <span class="news-company">thesysdev/openui</span>
-  <span class="repo-stars">★ 21,046</span>
-  <br>
-  <span class="lc lang-en">Open standard for ‘generative UI’ – letting AI assistants answer with interactive charts, forms and buttons instead of plain text. About 1,300 new stars in a day.</span>
-  <span class="lc lang-de">Offener Standard für «generative UI» – KI-Assistenten antworten mit interaktiven Diagrammen, Formularen und Schaltflächen statt mit reinem Text. Rund 1.300 neue Sterne an einem Tag.</span>
-  <span class="lc lang-fr">Norme ouverte pour l'« interface générative » – les assistants IA répondent avec des graphiques, formulaires et boutons interactifs plutôt qu'avec du texte brut. Environ 1 300 nouvelles étoiles en un jour.</span>
-  <span class="lc lang-it">Standard aperto per la «UI generativa» – gli assistenti IA rispondono con grafici, moduli e pulsanti interattivi invece che con semplice testo. Circa 1.300 nuove stelle in un giorno.</span>
-  <span class="lc lang-zh">「生成式界面」开放标准——让 AI 助手用交互式图表、表单和按钮而非纯文本作答。单日新增约 1,300 颗星。</span>
-  <br><a class="news-source" href="https://github.com/thesysdev/openui" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
-</div>
-<div class="news-item">
   <span class="news-company">RinDig/icm-architect</span>
-  <span class="repo-stars">★ 9,411</span>
+  <span class="repo-stars">★ 9,692</span>
   <br>
-  <span class="lc lang-en">Agent skill that turns a process, idea or problem into a structured folder workspace that AI agents can work through, or tidies up an existing folder. About 1,300 new stars in a day.</span>
-  <span class="lc lang-de">Agenten-Skill, der einen Prozess, eine Idee oder ein Problem in einen strukturierten Ordner-Arbeitsbereich verwandelt, den KI-Agenten abarbeiten können, oder einen bestehenden Ordner neu ordnet. Rund 1.300 neue Sterne an einem Tag.</span>
-  <span class="lc lang-fr">Compétence d'agent qui transforme un processus, une idée ou un problème en espace de travail structuré en dossiers que des agents IA peuvent parcourir, ou réorganise un dossier existant. Environ 1 300 nouvelles étoiles en un jour.</span>
-  <span class="lc lang-it">Skill per agenti che trasforma un processo, un'idea o un problema in uno spazio di lavoro a cartelle strutturato che gli agenti IA possono seguire, o riorganizza una cartella esistente. Circa 1.300 nuove stelle in un giorno.</span>
-  <span class="lc lang-zh">一个智能体技能，可将流程、想法或问题转化为供 AI 智能体逐步处理的结构化文件夹工作区，或整理现有文件夹。单日新增约 1,300 颗星。</span>
+  <span class="lc lang-en">Add-on skill for AI assistants that turns any process, idea or problem into an organised folder structure the assistant then works through step by step. About 1,700 new stars in 24 hours.</span>
+  <span class="lc lang-de">Zusatz-Skill für KI-Assistenten, der einen Prozess, eine Idee oder ein Problem in eine geordnete Ordnerstruktur verwandelt, die der Assistent dann Schritt für Schritt abarbeitet. Rund 1.700 neue Sterne in 24 Stunden.</span>
+  <span class="lc lang-fr">Compétence complémentaire pour assistants IA qui transforme un processus, une idée ou un problème en arborescence de dossiers organisée, que l'assistant traite ensuite étape par étape. Environ 1 700 nouvelles étoiles en 24 heures.</span>
+  <span class="lc lang-it">Skill aggiuntiva per assistenti IA che trasforma un processo, un'idea o un problema in una struttura di cartelle ordinata, che l'assistente poi affronta passo dopo passo. Circa 1.700 nuove stelle in 24 ore.</span>
+  <span class="lc lang-zh">AI 助手的附加技能，可把任何流程、想法或问题转化为有序的文件夹结构，再由助手逐步完成。24 小时内新增约 1,700 颗星。</span>
   <br><a class="news-source" href="https://github.com/RinDig/icm-architect" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
 </div>
 <div class="news-item">
   <span class="news-company">magnitudedev/magnitude</span>
-  <span class="repo-stars">★ 12,260</span>
+  <span class="repo-stars">★ 12,575</span>
   <br>
-  <span class="lc lang-en">Open-source engine that spreads a model across GPU, RAM and SSD so large models run on everyday Macs and PCs – another route to keeping sensitive data local. About 1,000 new stars in a day.</span>
-  <span class="lc lang-de">Open-Source-Engine, die ein Modell auf GPU, Arbeitsspeicher und SSD verteilt, sodass grosse Modelle auf gewöhnlichen Macs und PCs laufen – ein weiterer Weg, sensible Daten lokal zu halten. Rund 1.000 neue Sterne an einem Tag.</span>
-  <span class="lc lang-fr">Moteur open source qui répartit un modèle entre GPU, mémoire vive et SSD pour faire tourner de grands modèles sur des Mac et PC ordinaires – une autre façon de garder les données sensibles en local. Environ 1 000 nouvelles étoiles en un jour.</span>
-  <span class="lc lang-it">Motore open source che distribuisce un modello tra GPU, RAM e SSD così da eseguire grandi modelli su normali Mac e PC – un'altra strada per tenere in locale i dati sensibili. Circa 1.000 nuove stelle in un giorno.</span>
-  <span class="lc lang-zh">开源引擎，可将模型分布在 GPU、内存和 SSD 上，让大型模型在普通 Mac 和 PC 上运行——又一种让敏感数据留在本地的方式。单日新增约 1,000 颗星。</span>
+  <span class="lc lang-en">Free, open-source software that runs AI language models on everyday Macs and PCs by spreading the model across the graphics card, memory and disk – useful for keeping sensitive data on your own machine. About 1,400 new stars in 24 hours.</span>
+  <span class="lc lang-de">Freie Open-Source-Software, die KI-Sprachmodelle auf gewöhnlichen Macs und PCs ausführt, indem sie das Modell auf Grafikkarte, Arbeitsspeicher und Festplatte verteilt – nützlich, um sensible Daten auf dem eigenen Rechner zu behalten. Rund 1.400 neue Sterne in 24 Stunden.</span>
+  <span class="lc lang-fr">Logiciel libre qui fait tourner des modèles de langage IA sur des Mac et PC ordinaires en répartissant le modèle entre carte graphique, mémoire et disque – utile pour garder des données sensibles sur sa propre machine. Environ 1 400 nouvelles étoiles en 24 heures.</span>
+  <span class="lc lang-it">Software libero e open source che esegue modelli linguistici IA su normali Mac e PC distribuendo il modello tra scheda grafica, memoria e disco – utile per tenere i dati sensibili sul proprio computer. Circa 1.400 nuove stelle in 24 ore.</span>
+  <span class="lc lang-zh">免费开源软件，把模型分散到显卡、内存和硬盘上，让 AI 语言模型能在普通 Mac 和 PC 上运行——便于把敏感数据留在自己的电脑上。24 小时内新增约 1,400 颗星。</span>
   <br><a class="news-source" href="https://github.com/magnitudedev/magnitude" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
 </div>
 <div class="news-item">
-  <span class="news-company">obra/superpowers</span>
-  <span class="repo-stars">★ 334,664</span>
+  <span class="news-company">cathrynlavery/diagram-design</span>
+  <span class="repo-stars">★ 80,683</span>
   <br>
-  <span class="lc lang-en">Agentic skills framework and software-development method for coding agents such as Claude Code. About 5,400 new stars this week.</span>
-  <span class="lc lang-de">Framework für Agenten-Skills und Methode der Softwareentwicklung für Coding-Agenten wie Claude Code. Rund 5.400 neue Sterne diese Woche.</span>
-  <span class="lc lang-fr">Cadre de compétences pour agents et méthode de développement logiciel pour les agents de code comme Claude Code. Environ 5 400 nouvelles étoiles cette semaine.</span>
-  <span class="lc lang-it">Framework di skill per agenti e metodo di sviluppo software per agenti di programmazione come Claude Code. Circa 5.400 nuove stelle questa settimana.</span>
-  <span class="lc lang-zh">面向 Claude Code 等编程智能体的智能体技能框架和软件开发方法。本周新增约 5,400 颗星。</span>
-  <br><a class="news-source" href="https://github.com/obra/superpowers" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
+  <span class="lc lang-en">Add-on skill for AI coding assistants (Claude Code, Copilot, Cursor and others) that draws clean, publication-style diagrams – 54 types, as self-contained web graphics. About 4,400 new stars this week.</span>
+  <span class="lc lang-de">Zusatz-Skill für KI-Programmierassistenten (Claude Code, Copilot, Cursor und andere), der saubere Diagramme in Publikationsqualität zeichnet – 54 Typen, als eigenständige Webgrafiken. Rund 4.400 neue Sterne diese Woche.</span>
+  <span class="lc lang-fr">Compétence complémentaire pour assistants de programmation IA (Claude Code, Copilot, Cursor et autres) qui dessine des diagrammes soignés, dignes d'une publication – 54 types, sous forme de graphiques web autonomes. Environ 4 400 nouvelles étoiles cette semaine.</span>
+  <span class="lc lang-it">Skill aggiuntiva per assistenti di programmazione IA (Claude Code, Copilot, Cursor e altri) che disegna diagrammi puliti, da pubblicazione – 54 tipi, come grafiche web autonome. Circa 4.400 nuove stelle questa settimana.</span>
+  <span class="lc lang-zh">AI 编程助手（Claude Code、Copilot、Cursor 等）的附加技能，可绘制简洁、达到出版水准的图表——共 54 种类型，生成独立的网页图形。本周新增约 4,400 颗星。</span>
+  <br><a class="news-source" href="https://github.com/cathrynlavery/diagram-design" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
 </div>
+<div class="news-item">
+  <span class="news-company">mvanhorn/last30days-skill</span>
+  <span class="repo-stars">★ 82,229</span>
+  <br>
+  <span class="lc lang-en">Add-on skill that lets an AI assistant research what people have said about any topic over the past month across Reddit, X, YouTube, Hacker News and 15+ other sources. About 4,000 new stars this week.</span>
+  <span class="lc lang-de">Zusatz-Skill, mit dem ein KI-Assistent recherchiert, was im letzten Monat zu einem beliebigen Thema auf Reddit, X, YouTube, Hacker News und über 15 weiteren Quellen gesagt wurde. Rund 4.000 neue Sterne diese Woche.</span>
+  <span class="lc lang-fr">Compétence complémentaire qui permet à un assistant IA de rechercher ce qui s'est dit sur un sujet au cours du dernier mois sur Reddit, X, YouTube, Hacker News et plus de 15 autres sources. Environ 4 000 nouvelles étoiles cette semaine.</span>
+  <span class="lc lang-it">Skill aggiuntiva che permette a un assistente IA di ricercare cosa si è detto su qualsiasi tema nell'ultimo mese su Reddit, X, YouTube, Hacker News e oltre 15 altre fonti. Circa 4.000 nuove stelle questa settimana.</span>
+  <span class="lc lang-zh">附加技能，让 AI 助手调研过去一个月 Reddit、X、YouTube、Hacker News 等 15 个以上来源中人们对任一话题的讨论。本周新增约 4,000 颗星。</span>
+  <br><a class="news-source" href="https://github.com/mvanhorn/last30days-skill" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
 </div>
+<div class="news-item">
+  <span class="news-company">thesysdev/openui</span>
+  <span class="repo-stars">★ 21,237</span>
+  <br>
+  <span class="lc lang-en">Open standard and toolkit for 'generative user interfaces': describe the screen you want in plain words and the AI builds a working web interface. About 1,200 new stars in 24 hours.</span>
+  <span class="lc lang-de">Offener Standard und Werkzeugkasten für «generative Benutzeroberflächen»: Man beschreibt den gewünschten Bildschirm in Alltagssprache, und die KI baut eine funktionierende Weboberfläche. Rund 1.200 neue Sterne in 24 Stunden.</span>
+  <span class="lc lang-fr">Standard ouvert et boîte à outils pour les « interfaces génératives » : décrivez l'écran voulu en langage courant et l'IA construit une interface web fonctionnelle. Environ 1 200 nouvelles étoiles en 24 heures.</span>
+  <span class="lc lang-it">Standard aperto e kit di strumenti per le «interfacce generative»: si descrive a parole la schermata desiderata e l'IA costruisce un'interfaccia web funzionante. Circa 1.200 nuove stelle in 24 ore.</span>
+  <span class="lc lang-zh">「生成式用户界面」的开放标准与工具包：用日常语言描述想要的界面，AI 即可构建可用的网页界面。24 小时内新增约 1,200 颗星。</span>
+  <br><a class="news-source" href="https://github.com/thesysdev/openui" target="_blank"><span data-i18n="gh_source">View on GitHub →</span></a>
+</div></div>
       </div>
     </div>
   </section>
@@ -956,7 +910,8 @@ const AA_SCI  = 'https://artificialanalysis.ai/evaluations/scicode';
 const AA_HLE  = 'https://artificialanalysis.ai/evaluations/hle-diamond';
 const AA_OMNI = 'https://artificialanalysis.ai/evaluations/omniscience';
 const AA_GDP  = 'https://artificialanalysis.ai/evaluations/gdpval-aa';
-const AA_EVALS = ' (<a href="'+AA_HLE+'" target="_blank">HLE-Diamond</a>, <a href="'+AA_OMNI+'" target="_blank">AA-Omniscience</a>, <a href="'+AA_GDP+'" target="_blank">GDPval-AA</a>)';
+const AA_MLCR = 'https://artificialanalysis.ai/evaluations/mlcr-aa';
+const AA_EVALS = ' (<a href="'+AA_SCI+'" target="_blank">SciCode</a>, <a href="'+AA_HLE+'" target="_blank">HLE-Diamond</a>, <a href="'+AA_OMNI+'" target="_blank">AA-Omniscience</a>, <a href="'+AA_GDP+'" target="_blank">GDPval-AA</a>, <a href="'+AA_MLCR+'" target="_blank">MLCR-AA</a>)';
 const T = {
   en: {
     lang_label:'Language', dark_toggle:'Dark mode', subtitle:'Frontier model rankings and the latest AI news',
@@ -972,7 +927,8 @@ const T = {
     col_hle:'HLE-Diamond', col_hle_hint:'expert academic questions, 0–100%',
     col_omni:'AA-Omniscience v1.1 accuracy', col_omni_hint:'factual questions answered correctly, 0–100%',
     col_gdpval:'GDPval-AA v2.1', col_gdpval_hint:'real-world work tasks, Elo (higher is better)',
-    legend:'<strong>How to read:</strong> The <strong>Artificial Analysis Intelligence Index</strong> (0–100) is a single blended quality score. The next three columns show specific skills – AA-Omniscience v1.1 and HLE-Diamond are part of the current Intelligence Index (v5.0.2), while Artificial Analysis now lists GDPval-AA as a ‘legacy’ benchmark (no longer in the Index): <strong>HLE-Diamond</strong> = 1,000 cleaned and revised expert-level academic questions from Humanity\'s Last Exam, half reasoning and half knowledge, 272 with an image (0–100%); <strong>AA-Omniscience v1.1 accuracy</strong> = share of 3,000 factual questions across 6 major subject areas answered correctly (0–100%) – it counts correct answers only and says nothing about whether a model admits ignorance or invents an answer; <strong>GDPval-AA v2.1</strong> = 220 real-world professional tasks across 44 occupations and 9 industries, scored as an Elo rating from blind pairwise comparisons (higher is better). Artificial Analysis publishes this as raw Elo, anchored to DeepSeek V4.1 Flash (max) at 1,600 – a relative ranking, <em>not</em> the share of tasks completed correctly. GDPval-AA v2.1 scores are published for 10 of these 20 models. <a href="'+AA_SCI+'" target="_blank">SciCode</a> (scientific coding) was left out on 8 December 2026: only 7 of the 20 models have a score, it is now a legacy benchmark, and Artificial Analysis marks it as ‘under review’ after an independent audit flagged possible errors in its dataset. <span class="badge-os" style="vertical-align:baseline">Open</span> = weights publicly downloadable. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = input modalities beyond text. Open-weights status comes from the Artificial Analysis dataset; modalities were checked per model on Artificial Analysis or the provider\'s API docs. A missing badge means \'not confirmed\', not \'not supported\'. Audio and video input are confirmed only for Gemini 4 Neon and Gemini 4 Carbon. <strong>Price</strong> = CHF per 1M tokens at USD 1 = CHF 0.8524 (8 December 2026). The leaderboard page now shows cost per task rather than a per-token price, so we calculated the blended rate ourselves from the Artificial Analysis list prices using its published 7:2:1 ratio of cache-hit : input : output tokens. It is a per-token rate, so it is identical for every reasoning-effort setting of a model – what changes is how many tokens the model spends. Speed ≈ words/sec. Context = max text at once. Suffixes such as (max), (high), (medium) are reasoning-effort settings of the same model, scored separately. \'not reported\' means the value is not published; those cells always sort to the bottom. Data: <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+' – verify before decisions.',
+    col_mlcr:'MLCR-AA', col_mlcr_hint:'medical record reasoning, pass rate 0–100%',
+    legend:'<strong>How to read:</strong> The <strong>Artificial Analysis Intelligence Index</strong> (0–100) is a single blended quality score. The next four columns show specific skills – AA-Omniscience v1.1 and HLE-Diamond are part of the current Intelligence Index (v5.0.2), Artificial Analysis now lists GDPval-AA as a ‘legacy’ benchmark (no longer in the Index), and MLCR-AA is a standalone evaluation that does not count towards the Index: <strong>HLE-Diamond</strong> = 1,000 cleaned and revised expert-level academic questions from Humanity\'s Last Exam, half reasoning and half knowledge, 272 with an image (0–100%); <strong>AA-Omniscience v1.1 accuracy</strong> = share of 3,000 factual questions across 6 major subject areas answered correctly (0–100%) – it counts correct answers only and says nothing about whether a model admits ignorance or invents an answer; <strong>GDPval-AA v2.1</strong> = 220 real-world professional tasks across 44 occupations and 9 industries, scored as an Elo rating from blind pairwise comparisons (higher is better). Artificial Analysis publishes this as raw Elo, anchored to DeepSeek V4.1 Flash (max) at 1,600 – a relative ranking, <em>not</em> the share of tasks completed correctly. <strong>MLCR-AA</strong> = reasoning over long, fragmented medical records (synthetic case files of about 25,000–64,000 tokens, roughly 19,000–48,000 words) – for example rebuilding a treatment timeline or judging whether an injury is linked to a workplace incident; from an open benchmark by Wisedocs. The score is the pass rate (0–100%): the share of answers that a majority of three AI judges, checking against expert-annotated reference answers, find complete and free of any claim that contradicts the record. Artificial Analysis runs a private set of 60 of the hardest questions 3 times each, so small differences should not be over-read, and the tasks mirror insurance and healthcare claims review rather than direct patient care. SciCode (writing scientific analysis code) is left out on 8 December 2026: only 7 of the top 20 models have a score, and Artificial Analysis lists it as legacy and marks it ‘under review’ after an independent audit flagged possible errors in its dataset. GDPval-AA v2.1 has a score for 10 of the 20 models and MLCR-AA for 17. <span class="badge-os" style="vertical-align:baseline">Open</span> = weights publicly downloadable. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = input modalities beyond text. Open-weights status comes from the Artificial Analysis dataset; modalities were checked per model on Artificial Analysis or the provider\'s API docs. A missing badge means \'not confirmed\', not \'not supported\'. Audio and video input are confirmed only for Gemini 4 Neon and Gemini 4 Carbon. <strong>Price</strong> = CHF per 1M tokens at USD 1 = CHF 0.8524 (8 December 2026). The leaderboard page now shows cost per task rather than a per-token price, so we calculated the blended rate ourselves from the Artificial Analysis list prices using its published 7:2:1 ratio of cache-hit : input : output tokens. It is a per-token rate, so it is identical for every reasoning-effort setting of a model – what changes is how many tokens the model spends. Speed ≈ words/sec. Context = max text at once. Suffixes such as (max), (high), (medium) are reasoning-effort settings of the same model, scored separately. \'not reported\' means the value is not published; those cells always sort to the bottom. Data: <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+' – verify before decisions.',
     news_title:"What's new this week",
     news_desc:'Announcements from AI companies – items older than 72 hours are date-stamped. Click "Source" to read the original.',
     cat_releases:'New AI models released', cat_pricing:'Price and plan changes',
@@ -996,7 +952,8 @@ const T = {
     col_hle:'HLE-Diamond', col_hle_hint:'akademische Fragen auf Expertenniveau, 0–100%',
     col_omni:'AA-Omniscience v1.1 Genauigkeit', col_omni_hint:'korrekt beantwortete Faktenfragen, 0–100%',
     col_gdpval:'GDPval-AA v2.1', col_gdpval_hint:'reale Arbeitsaufgaben, Elo (höher ist besser)',
-    legend:'<strong>So lesen Sie die Tabelle:</strong> Der <strong>Artificial Analysis Intelligence Index</strong> (0–100) ist ein einzelner gemischter Qualitätswert. Die drei folgenden Spalten zeigen einzelne Fähigkeiten – AA-Omniscience v1.1 und HLE-Diamond gehören zum aktuellen Intelligence Index (v5.0.2), GDPval-AA führt Artificial Analysis inzwischen als «Legacy»-Benchmark (nicht mehr im Index): <strong>HLE-Diamond</strong> = 1.000 bereinigte und überarbeitete akademische Fragen auf Expertenniveau aus Humanity\'s Last Exam, je zur Hälfte Denk- und Wissensfragen, 272 davon mit Bild (0–100%); <strong>AA-Omniscience v1.1 Genauigkeit</strong> = Anteil korrekt beantworteter Fragen aus 3.000 Faktenfragen in 6 grossen Wissensbereichen (0–100%) – gezählt werden nur richtige Antworten, über Unwissen-Eingestehen oder Erfinden sagt der Wert nichts; <strong>GDPval-AA v2.1</strong> = 220 reale Arbeitsaufgaben aus 44 Berufen und 9 Branchen, als Elo-Wert aus blinden Paarvergleichen bewertet (höher ist besser). Artificial Analysis veröffentlicht ihn als rohen Elo-Wert, verankert bei DeepSeek V4.1 Flash (max) = 1.600 – eine relative Rangfolge, <em>nicht</em> der Anteil korrekt erledigter Aufgaben. GDPval-AA-v2.1-Werte liegen für 10 dieser 20 Modelle vor. <a href="'+AA_SCI+'" target="_blank">SciCode</a> (wissenschaftliches Programmieren) wurde am 8. Dezember 2026 weggelassen: Nur 7 der 20 Modelle haben einen Wert, es ist inzwischen ein Legacy-Benchmark, und Artificial Analysis führt es als «in Prüfung», nachdem ein unabhängiges Audit mögliche Fehler im Datensatz gemeldet hat. <span class="badge-os" style="vertical-align:baseline">Open</span> = Gewichte öffentlich herunterladbar. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = Eingabemodalitäten über Text hinaus. Der Open-Weights-Status stammt aus dem Artificial-Analysis-Datensatz; Modalitäten wurden je Modell bei Artificial Analysis oder in der API-Dokumentation des Anbieters geprüft. Ein fehlendes Badge bedeutet «nicht bestätigt», nicht «nicht unterstützt». Audio- und Video-Eingabe sind nur für Gemini 4 Neon und Gemini 4 Carbon bestätigt. <strong>Preis</strong> = CHF pro 1M Tokens bei USD 1 = CHF 0.8524 (8. Dezember 2026). Die Rangliste zeigt inzwischen Kosten pro Aufgabe statt eines Token-Preises; den gemischten Satz haben wir daher selbst aus den Listenpreisen von Artificial Analysis berechnet, mit dessen veröffentlichtem Verhältnis 7:2:1 für Cache-Treffer : Eingabe : Ausgabe. Es ist ein Satz pro Token und daher für jede Denkaufwand-Stufe eines Modells identisch – es ändert sich nur, wie viele Tokens das Modell verbraucht. Geschwindigkeit ≈ Wörter/Sek. Kontext = maximaler Text auf einmal. Zusätze wie (max), (high), (medium) sind Denkaufwand-Stufen desselben Modells, separat bewertet. «not reported» heisst, der Wert ist nicht veröffentlicht; solche Zellen sortieren stets nach unten. Daten: <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'.',
+    col_mlcr:'MLCR-AA', col_mlcr_hint:'Schlussfolgern in Krankenakten, Bestehensquote 0–100%',
+    legend:'<strong>So lesen Sie die Tabelle:</strong> Der <strong>Artificial Analysis Intelligence Index</strong> (0–100) ist ein einzelner gemischter Qualitätswert. Die vier folgenden Spalten zeigen einzelne Fähigkeiten – AA-Omniscience v1.1 und HLE-Diamond gehören zum aktuellen Intelligence Index (v5.0.2), GDPval-AA führt Artificial Analysis inzwischen als «Legacy»-Benchmark (nicht mehr im Index), und MLCR-AA ist eine eigenständige Evaluation, die nicht in den Index einfliesst: <strong>HLE-Diamond</strong> = 1.000 bereinigte und überarbeitete akademische Fragen auf Expertenniveau aus Humanity\'s Last Exam, je zur Hälfte Denk- und Wissensfragen, 272 davon mit Bild (0–100%); <strong>AA-Omniscience v1.1 Genauigkeit</strong> = Anteil korrekt beantworteter Fragen aus 3.000 Faktenfragen in 6 grossen Wissensbereichen (0–100%) – gezählt werden nur richtige Antworten, über Unwissen-Eingestehen oder Erfinden sagt der Wert nichts; <strong>GDPval-AA v2.1</strong> = 220 reale Arbeitsaufgaben aus 44 Berufen und 9 Branchen, als Elo-Wert aus blinden Paarvergleichen bewertet (höher ist besser). Artificial Analysis veröffentlicht ihn als rohen Elo-Wert, verankert bei DeepSeek V4.1 Flash (max) = 1.600 – eine relative Rangfolge, <em>nicht</em> der Anteil korrekt erledigter Aufgaben. <strong>MLCR-AA</strong> = Schlussfolgern über lange, verstreute Krankenakten (synthetische Falldossiers von etwa 25.000–64.000 Tokens, rund 19.000–48.000 Wörter) – etwa einen Behandlungsverlauf rekonstruieren oder beurteilen, ob eine Verletzung mit einem Arbeitsunfall zusammenhängt; aus einem offenen Benchmark von Wisedocs. Der Wert ist die Bestehensquote (0–100%): der Anteil der Antworten, die eine Mehrheit von drei KI-Prüfmodellen – im Abgleich mit von Fachleuten annotierten Referenzantworten – als vollständig und frei von Aussagen bewertet, die der Akte widersprechen. Artificial Analysis verwendet einen privaten Satz von 60 der schwierigsten Fragen, je dreimal ausgeführt; kleine Unterschiede daher nicht überbewerten. Die Aufgaben entsprechen der Prüfung von Versicherungs- und Gesundheitsfällen, nicht der direkten Patientenversorgung. SciCode (wissenschaftlichen Analysecode schreiben) fehlt am 8. Dezember 2026: Nur 7 der Top-20-Modelle haben einen Wert; Artificial Analysis führt SciCode zudem als «Legacy» und «in Prüfung», nachdem ein unabhängiges Audit mögliche Fehler im Datensatz gemeldet hat. GDPval-AA v2.1 hat Werte für 10 der 20 Modelle, MLCR-AA für 17. <span class="badge-os" style="vertical-align:baseline">Open</span> = Gewichte öffentlich herunterladbar. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = Eingabemodalitäten über Text hinaus. Der Open-Weights-Status stammt aus dem Artificial-Analysis-Datensatz; Modalitäten wurden je Modell bei Artificial Analysis oder in der API-Dokumentation des Anbieters geprüft. Ein fehlendes Badge bedeutet «nicht bestätigt», nicht «nicht unterstützt». Audio- und Video-Eingabe sind nur für Gemini 4 Neon und Gemini 4 Carbon bestätigt. <strong>Preis</strong> = CHF pro 1M Tokens bei USD 1 = CHF 0.8524 (8. Dezember 2026). Die Rangliste zeigt inzwischen Kosten pro Aufgabe statt eines Token-Preises; den gemischten Satz haben wir daher selbst aus den Listenpreisen von Artificial Analysis berechnet, mit dessen veröffentlichtem Verhältnis 7:2:1 für Cache-Treffer : Eingabe : Ausgabe. Es ist ein Satz pro Token und daher für jede Denkaufwand-Stufe eines Modells identisch – es ändert sich nur, wie viele Tokens das Modell verbraucht. Geschwindigkeit ≈ Wörter/Sek. Kontext = maximaler Text auf einmal. Zusätze wie (max), (high), (medium) sind Denkaufwand-Stufen desselben Modells, separat bewertet. «not reported» heisst, der Wert ist nicht veröffentlicht; solche Zellen sortieren stets nach unten. Daten: <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'.',
     news_title:'Neuigkeiten dieser Woche',
     news_desc:'KI-Ankündigungen – ältere Einträge sind datiert. Auf „Quelle" klicken für das Original.',
     cat_releases:'Neue KI-Modelle veröffentlicht', cat_pricing:'Preis- und Planänderungen',
@@ -1020,7 +977,8 @@ const T = {
     col_hle:'HLE-Diamond', col_hle_hint:'questions académiques de niveau expert, 0–100%',
     col_omni:'Exactitude AA-Omniscience v1.1', col_omni_hint:'questions factuelles correctes, 0–100%',
     col_gdpval:'GDPval-AA v2.1', col_gdpval_hint:'tâches professionnelles réelles, Elo (plus haut = mieux)',
-    legend:'<strong>Comment lire :</strong> L\'<strong>Artificial Analysis Intelligence Index</strong> (0–100) est un score de qualité composite unique. Les trois colonnes suivantes montrent des compétences précises – AA-Omniscience v1.1 et HLE-Diamond font partie de l\'Intelligence Index actuel (v5.0.2), tandis qu\'Artificial Analysis classe désormais GDPval-AA comme benchmark « legacy » (hors de l\'Index) : <strong>HLE-Diamond</strong> = 1 000 questions académiques de niveau expert issues de Humanity\'s Last Exam, nettoyées et révisées, moitié raisonnement et moitié connaissances, dont 272 avec image (0–100%) ; <strong>Exactitude AA-Omniscience v1.1</strong> = part des 3 000 questions factuelles sur 6 grands domaines auxquelles le modèle répond correctement (0–100%) – seules les bonnes réponses comptent, rien n\'est dit sur l\'aveu d\'ignorance ou l\'invention ; <strong>GDPval-AA v2.1</strong> = 220 tâches professionnelles réelles couvrant 44 métiers et 9 secteurs, notées par un score Elo issu de comparaisons appariées en aveugle (plus haut = mieux). Artificial Analysis le publie en Elo brut, ancré sur DeepSeek V4.1 Flash (max) à 1 600 – un classement relatif, <em>pas</em> la part de tâches réussies. Des scores GDPval-AA v2.1 sont publiés pour 10 de ces 20 modèles. <a href="'+AA_SCI+'" target="_blank">SciCode</a> (programmation scientifique) a été retiré le 8 décembre 2026 : seuls 7 des 20 modèles ont un score, c\'est désormais un benchmark « legacy » et Artificial Analysis le classe « en cours de révision », un audit indépendant ayant signalé de possibles erreurs dans ses données. <span class="badge-os" style="vertical-align:baseline">Open</span> = poids téléchargeables publiquement. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = modalités d\'entrée au-delà du texte. Le statut des poids ouverts provient du jeu de données Artificial Analysis ; les modalités ont été vérifiées modèle par modèle sur Artificial Analysis ou dans la documentation API du fournisseur. Un badge absent signifie « non confirmé », pas « non pris en charge ». L\'entrée audio et vidéo n\'est confirmée que pour Gemini 4 Neon et Gemini 4 Carbon. <strong>Prix</strong> = CHF par 1M tokens à 1 USD = CHF 0.8524 (8 décembre 2026). Le classement affiche désormais un coût par tâche plutôt qu\'un prix par token ; nous avons donc calculé nous-mêmes le tarif mixte à partir des prix catalogue d\'Artificial Analysis, avec son ratio publié 7:2:1 entre tokens en cache, entrée et sortie. C\'est un tarif par token, donc identique pour tous les niveaux d\'effort d\'un modèle – seul change le nombre de tokens consommés. Vitesse ≈ mots/sec. Contexte = texte maximal en une fois. Les suffixes (max), (high), (medium) sont des niveaux d\'effort de raisonnement du même modèle, notés séparément. « not reported » signifie que la valeur n\'est pas publiée ; ces cellules se classent toujours en bas. Données : <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'.',
+    col_mlcr:'MLCR-AA', col_mlcr_hint:'raisonnement sur dossiers médicaux, taux de réussite 0–100%',
+    legend:'<strong>Comment lire :</strong> L\'<strong>Artificial Analysis Intelligence Index</strong> (0–100) est un score de qualité composite unique. Les quatre colonnes suivantes montrent des compétences précises – AA-Omniscience v1.1 et HLE-Diamond font partie de l\'Intelligence Index actuel (v5.0.2), Artificial Analysis classe désormais GDPval-AA comme benchmark « legacy » (hors de l\'Index), et MLCR-AA est une évaluation autonome qui ne compte pas dans l\'Index : <strong>HLE-Diamond</strong> = 1 000 questions académiques de niveau expert issues de Humanity\'s Last Exam, nettoyées et révisées, moitié raisonnement et moitié connaissances, dont 272 avec image (0–100%) ; <strong>Exactitude AA-Omniscience v1.1</strong> = part des 3 000 questions factuelles sur 6 grands domaines auxquelles le modèle répond correctement (0–100%) – seules les bonnes réponses comptent, rien n\'est dit sur l\'aveu d\'ignorance ou l\'invention ; <strong>GDPval-AA v2.1</strong> = 220 tâches professionnelles réelles couvrant 44 métiers et 9 secteurs, notées par un score Elo issu de comparaisons appariées en aveugle (plus haut = mieux). Artificial Analysis le publie en Elo brut, ancré sur DeepSeek V4.1 Flash (max) à 1 600 – un classement relatif, <em>pas</em> la part de tâches réussies. <strong>MLCR-AA</strong> = raisonner sur de longs dossiers médicaux fragmentés (dossiers synthétiques d\'environ 25 000 à 64 000 tokens, soit environ 19 000 à 48 000 mots) – par exemple reconstituer la chronologie d\'un traitement ou juger si une blessure est liée à un accident du travail ; benchmark ouvert de Wisedocs. Le score est le taux de réussite (0–100%) : la part des réponses qu\'une majorité de trois juges IA, comparant avec des réponses de référence annotées par des experts, estiment complètes et sans affirmation contredisant le dossier. Artificial Analysis utilise un jeu privé de 60 des questions les plus difficiles, chacune exécutée 3 fois : de petites différences ne doivent pas être surinterprétées, et les tâches relèvent de l\'examen de dossiers d\'assurance et de santé plutôt que des soins directs aux patients. SciCode (écrire du code d\'analyse scientifique) est omis le 8 décembre 2026 : seuls 7 des 20 premiers modèles ont un score ; Artificial Analysis le classe en outre « legacy » et « en cours de révision », un audit indépendant ayant signalé de possibles erreurs dans ses données. GDPval-AA v2.1 a un score pour 10 des 20 modèles, MLCR-AA pour 17. <span class="badge-os" style="vertical-align:baseline">Open</span> = poids téléchargeables publiquement. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = modalités d\'entrée au-delà du texte. Le statut des poids ouverts provient du jeu de données Artificial Analysis ; les modalités ont été vérifiées modèle par modèle sur Artificial Analysis ou dans la documentation API du fournisseur. Un badge absent signifie « non confirmé », pas « non pris en charge ». L\'entrée audio et vidéo n\'est confirmée que pour Gemini 4 Neon et Gemini 4 Carbon. <strong>Prix</strong> = CHF par 1M tokens à 1 USD = CHF 0.8524 (8 décembre 2026). Le classement affiche désormais un coût par tâche plutôt qu\'un prix par token ; nous avons donc calculé nous-mêmes le tarif mixte à partir des prix catalogue d\'Artificial Analysis, avec son ratio publié 7:2:1 entre tokens en cache, entrée et sortie. C\'est un tarif par token, donc identique pour tous les niveaux d\'effort d\'un modèle – seul change le nombre de tokens consommés. Vitesse ≈ mots/sec. Contexte = texte maximal en une fois. Les suffixes (max), (high), (medium) sont des niveaux d\'effort de raisonnement du même modèle, notés séparément. « not reported » signifie que la valeur n\'est pas publiée ; ces cellules se classent toujours en bas. Données : <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'.',
     news_title:'Quoi de neuf cette semaine',
     news_desc:'Annonces des entreprises IA – éléments de plus de 72 h datés. Cliquez sur « Source » pour l\'original.',
     cat_releases:'Nouveaux modèles IA publiés', cat_pricing:'Changements de prix et d\'offres',
@@ -1044,7 +1002,8 @@ const T = {
     col_hle:'HLE-Diamond', col_hle_hint:'domande accademiche di livello esperto, 0–100%',
     col_omni:'Accuratezza AA-Omniscience v1.1', col_omni_hint:'domande fattuali corrette, 0–100%',
     col_gdpval:'GDPval-AA v2.1', col_gdpval_hint:'compiti di lavoro reali, Elo (più alto = meglio)',
-    legend:'<strong>Come leggere:</strong> L\'<strong>Artificial Analysis Intelligence Index</strong> (0–100) è un unico punteggio di qualità composito. Le tre colonne successive mostrano competenze specifiche – AA-Omniscience v1.1 e HLE-Diamond fanno parte dell\'Intelligence Index attuale (v5.0.2), mentre Artificial Analysis classifica ora GDPval-AA come benchmark «legacy» (non più nell\'Index): <strong>HLE-Diamond</strong> = 1.000 domande accademiche di livello esperto tratte da Humanity\'s Last Exam, ripulite e riviste, metà di ragionamento e metà di conoscenza, 272 con immagine (0–100%); <strong>Accuratezza AA-Omniscience v1.1</strong> = quota delle 3.000 domande fattuali su 6 grandi ambiti a cui il modello risponde correttamente (0–100%) – conta solo le risposte corrette e non dice nulla su ammissione di ignoranza o invenzione; <strong>GDPval-AA v2.1</strong> = 220 compiti professionali reali in 44 occupazioni e 9 settori, valutati con un punteggio Elo da confronti appaiati in cieco (più alto = meglio). Artificial Analysis lo pubblica come Elo grezzo, ancorato a DeepSeek V4.1 Flash (max) = 1.600 – una classifica relativa, <em>non</em> la quota di compiti completati correttamente. I punteggi GDPval-AA v2.1 sono pubblicati per 10 di questi 20 modelli. <a href="'+AA_SCI+'" target="_blank">SciCode</a> (programmazione scientifica) è stato escluso l\'8 dicembre 2026: solo 7 dei 20 modelli hanno un punteggio, è ora un benchmark «legacy» e Artificial Analysis lo segnala come «in revisione» dopo che un audit indipendente ha rilevato possibili errori nel dataset. <span class="badge-os" style="vertical-align:baseline">Open</span> = pesi scaricabili pubblicamente. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = modalità di input oltre al testo. Lo stato dei pesi aperti proviene dal dataset di Artificial Analysis; le modalità sono state verificate modello per modello su Artificial Analysis o nella documentazione API del fornitore. Un badge assente significa «non confermato», non «non supportato». Input audio e video confermati solo per Gemini 4 Neon e Gemini 4 Carbon. <strong>Prezzo</strong> = CHF per 1M token a 1 USD = CHF 0.8524 (8 dicembre 2026). La classifica ora mostra il costo per compito invece di un prezzo per token; abbiamo quindi calcolato noi la tariffa mista dai prezzi di listino di Artificial Analysis, con il suo rapporto pubblicato 7:2:1 tra token in cache, input e output. È una tariffa per token, quindi identica per ogni livello di sforzo di un modello – cambia solo quanti token il modello spende. Velocità ≈ parole/sec. Contesto = testo massimo in una volta. I suffissi (max), (high), (medium) sono livelli di sforzo di ragionamento dello stesso modello, valutati separatamente. «not reported» indica che il valore non è pubblicato; tali celle si ordinano sempre in fondo. Dati: <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'.',
+    col_mlcr:'MLCR-AA', col_mlcr_hint:'ragionamento su cartelle cliniche, tasso di superamento 0–100%',
+    legend:'<strong>Come leggere:</strong> L\'<strong>Artificial Analysis Intelligence Index</strong> (0–100) è un unico punteggio di qualità composito. Le quattro colonne successive mostrano competenze specifiche – AA-Omniscience v1.1 e HLE-Diamond fanno parte dell\'Intelligence Index attuale (v5.0.2), Artificial Analysis classifica ora GDPval-AA come benchmark «legacy» (non più nell\'Index), e MLCR-AA è una valutazione autonoma che non rientra nell\'Index: <strong>HLE-Diamond</strong> = 1.000 domande accademiche di livello esperto tratte da Humanity\'s Last Exam, ripulite e riviste, metà di ragionamento e metà di conoscenza, 272 con immagine (0–100%); <strong>Accuratezza AA-Omniscience v1.1</strong> = quota delle 3.000 domande fattuali su 6 grandi ambiti a cui il modello risponde correttamente (0–100%) – conta solo le risposte corrette e non dice nulla su ammissione di ignoranza o invenzione; <strong>GDPval-AA v2.1</strong> = 220 compiti professionali reali in 44 occupazioni e 9 settori, valutati con un punteggio Elo da confronti appaiati in cieco (più alto = meglio). Artificial Analysis lo pubblica come Elo grezzo, ancorato a DeepSeek V4.1 Flash (max) = 1.600 – una classifica relativa, <em>non</em> la quota di compiti completati correttamente. <strong>MLCR-AA</strong> = ragionare su cartelle cliniche lunghe e frammentate (fascicoli sintetici di circa 25.000–64.000 token, circa 19.000–48.000 parole) – ad esempio ricostruire la cronologia di un trattamento o valutare se una lesione è legata a un infortunio sul lavoro; benchmark aperto di Wisedocs. Il punteggio è il tasso di superamento (0–100%): la quota di risposte che una maggioranza di tre giudici IA, confrontandole con risposte di riferimento annotate da esperti, ritiene complete e prive di affermazioni in contrasto con la cartella. Artificial Analysis usa un set privato di 60 tra le domande più difficili, ciascuna eseguita 3 volte: piccole differenze non vanno sopravvalutate, e i compiti riflettono la revisione di pratiche assicurative e sanitarie, non la cura diretta dei pazienti. SciCode (scrivere codice di analisi scientifica) è escluso l\'8 dicembre 2026: solo 7 dei primi 20 modelli hanno un punteggio; Artificial Analysis lo classifica inoltre come «legacy» e «in revisione» dopo che un audit indipendente ha rilevato possibili errori nel dataset. GDPval-AA v2.1 ha un punteggio per 10 dei 20 modelli, MLCR-AA per 17. <span class="badge-os" style="vertical-align:baseline">Open</span> = pesi scaricabili pubblicamente. <span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = modalità di input oltre al testo. Lo stato dei pesi aperti proviene dal dataset di Artificial Analysis; le modalità sono state verificate modello per modello su Artificial Analysis o nella documentazione API del fornitore. Un badge assente significa «non confermato», non «non supportato». Input audio e video confermati solo per Gemini 4 Neon e Gemini 4 Carbon. <strong>Prezzo</strong> = CHF per 1M token a 1 USD = CHF 0.8524 (8 dicembre 2026). La classifica ora mostra il costo per compito invece di un prezzo per token; abbiamo quindi calcolato noi la tariffa mista dai prezzi di listino di Artificial Analysis, con il suo rapporto pubblicato 7:2:1 tra token in cache, input e output. È una tariffa per token, quindi identica per ogni livello di sforzo di un modello – cambia solo quanti token il modello spende. Velocità ≈ parole/sec. Contesto = testo massimo in una volta. I suffissi (max), (high), (medium) sono livelli di sforzo di ragionamento dello stesso modello, valutati separatamente. «not reported» indica che il valore non è pubblicato; tali celle si ordinano sempre in fondo. Dati: <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'.',
     news_title:'Novità di questa settimana',
     news_desc:'Annunci delle aziende IA – elementi più vecchi di 72 ore sono datati. Clicca "Fonte" per l\'originale.',
     cat_releases:'Nuovi modelli IA rilasciati', cat_pricing:'Modifiche a prezzi e piani',
@@ -1068,7 +1027,8 @@ const T = {
     col_hle:'HLE-Diamond', col_hle_hint:'专家级学术问题，0–100%',
     col_omni:'AA-Omniscience v1.1 准确率', col_omni_hint:'事实类问题答对比例，0–100%',
     col_gdpval:'GDPval-AA v2.1', col_gdpval_hint:'真实工作任务，Elo（越高越好）',
-    legend:'<strong>如何阅读：</strong><strong>Artificial Analysis Intelligence Index</strong>（0–100）为单一综合质量评分。紧随其后的三列展示具体能力——AA-Omniscience v1.1 和 HLE-Diamond 属于当前的 Intelligence Index（v5.0.2），而 GDPval-AA 已被 Artificial Analysis 列为「旧版（legacy）」基准（不再计入该指数）：<strong>HLE-Diamond</strong> = 从 Humanity\'s Last Exam 中清理、修订而成的 1,000 道专家级学术问题，推理与知识各半，其中 272 道含图片（0–100%）；<strong>AA-Omniscience v1.1 准确率</strong> = 覆盖 6 大领域的 3,000 道事实类问题中答对的比例（0–100%）——只统计答对数量，不反映模型在不知道时是承认还是编造；<strong>GDPval-AA v2.1</strong> = 覆盖 44 种职业、9 大行业的 220 项真实工作任务，采用盲测两两比较的 Elo 评分（越高越好）。Artificial Analysis 直接公布原始 Elo，以 DeepSeek V4.1 Flash (max) = 1,600 为锚点——这是相对排名，<em>并非</em>正确完成任务的比例。这 20 个模型中有 10 个公布了 GDPval-AA v2.1 分数。<a href="'+AA_SCI+'" target="_blank">SciCode</a>（科学编程）已于 2026 年 12 月 8 日移除：20 个模型中仅 7 个有分数，它现已是旧版基准，且 Artificial Analysis 将其标为「审核中」，因独立审计发现其数据集可能有误。<span class="badge-os" style="vertical-align:baseline">Open</span> = 权重可公开下载。<span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = 除文本外的输入模态。开源权重状态取自 Artificial Analysis 数据集；模态则逐个模型在 Artificial Analysis 或厂商 API 文档中核实。没有标签表示「未确认」，而非「不支持」。本榜前 20 名中，仅 Gemini 4 Neon 和 Gemini 4 Carbon 经确认支持音频和视频输入。<strong>价格</strong> = 每百万 token 的瑞士法郎价格，按 1 美元 = 0.8524 瑞士法郎换算（2026年12月8日）。排行榜页面现显示每项任务成本而非每 token 价格，因此我们依据 Artificial Analysis 的标价、按其公布的缓存命中 : 输入 : 输出 = 7:2:1 比例自行计算混合价格。这是按 token 计的费率，因此同一模型各推理投入档位完全相同——变化的只是模型消耗的 token 数量。速度 ≈ 词/秒。上下文 = 单次可读取的最大文本量。(max)、(high)、(medium) 等后缀是同一模型的不同推理投入档位，分别评分。「not reported」表示该数值未公布，此类单元格排序时始终置底。数据来自 <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'。',
+    col_mlcr:'MLCR-AA', col_mlcr_hint:'医疗记录推理，通过率 0–100%',
+    legend:'<strong>如何阅读：</strong><strong>Artificial Analysis Intelligence Index</strong>（0–100）为单一综合质量评分。紧随其后的四列展示具体能力——AA-Omniscience v1.1 和 HLE-Diamond 属于当前的 Intelligence Index（v5.0.2），GDPval-AA 已被 Artificial Analysis 列为「旧版（legacy）」基准（不再计入该指数），MLCR-AA 则是不计入该指数的独立评测：<strong>HLE-Diamond</strong> = 从 Humanity\'s Last Exam 中清理、修订而成的 1,000 道专家级学术问题，推理与知识各半，其中 272 道含图片（0–100%）；<strong>AA-Omniscience v1.1 准确率</strong> = 覆盖 6 大领域的 3,000 道事实类问题中答对的比例（0–100%）——只统计答对数量，不反映模型在不知道时是承认还是编造；<strong>GDPval-AA v2.1</strong> = 覆盖 44 种职业、9 大行业的 220 项真实工作任务，采用盲测两两比较的 Elo 评分（越高越好）。Artificial Analysis 直接公布原始 Elo，以 DeepSeek V4.1 Flash (max) = 1,600 为锚点——这是相对排名，<em>并非</em>正确完成任务的比例。<strong>MLCR-AA</strong> = 对冗长、分散的医疗记录进行推理（合成病例档案，约 25,000–64,000 个 token，约合 19,000–48,000 个英文单词）——例如重建治疗时间线，或判断某项损伤是否与工伤事故相关；源自 Wisedocs 的开放基准。分数为通过率（0–100%）：由三个 AI 评审模型对照专家标注的参考答案进行评判，多数认为回答完整且无任何与记录相矛盾之处的回答所占比例。Artificial Analysis 使用其中最难的 60 道题组成的非公开题集，每题运行 3 次，因此细小差异不宜过度解读；任务模拟的是保险与医疗理赔审核，而非直接的临床诊疗。2026 年 12 月 8 日的榜单未纳入 SciCode（编写科学分析代码）：前 20 名中仅 7 个模型有分数；此外 Artificial Analysis 已将其列为旧版（legacy）并标为「审核中」，因独立审计发现其数据集可能有误。前 20 名中有 10 个模型有 GDPval-AA v2.1 分数，17 个有 MLCR-AA 分数。<span class="badge-os" style="vertical-align:baseline">Open</span> = 权重可公开下载。<span class="badge-mm" style="vertical-align:baseline">Vision</span>/<span class="badge-mm" style="vertical-align:baseline">Audio</span>/<span class="badge-mm" style="vertical-align:baseline">Video</span> = 除文本外的输入模态。开源权重状态取自 Artificial Analysis 数据集；模态则逐个模型在 Artificial Analysis 或厂商 API 文档中核实。没有标签表示「未确认」，而非「不支持」。本榜前 20 名中，仅 Gemini 4 Neon 和 Gemini 4 Carbon 经确认支持音频和视频输入。<strong>价格</strong> = 每百万 token 的瑞士法郎价格，按 1 美元 = 0.8524 瑞士法郎换算（2026 年 12 月 8 日）。排行榜页面现显示每项任务成本而非每 token 价格，因此我们依据 Artificial Analysis 的标价、按其公布的缓存命中 : 输入 : 输出 = 7:2:1 比例自行计算混合价格。这是按 token 计的费率，因此同一模型各推理投入档位完全相同——变化的只是模型消耗的 token 数量。速度 ≈ 词/秒。上下文 = 单次可读取的最大文本量。(max)、(high)、(medium) 等后缀是同一模型的不同推理投入档位，分别评分。「not reported」表示该数值未公布，此类单元格排序时始终置底。数据来自 <a href="'+AA+'" target="_blank">Artificial Analysis</a>'+AA_EVALS+'。',
     news_title:'本周新动态',
     news_desc:'各AI公司的公告 — 超72小时的条目标有日期。点击「来源」阅读原文。',
     cat_releases:'新发布的AI模型', cat_pricing:'价格与方案变更',
